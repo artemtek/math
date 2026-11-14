@@ -1,17 +1,18 @@
 ---
+import Base from "../layouts/Base.astro";
+import { grades } from "../lib/worksheets";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Math</title>
-	</head>
-	<body>
-		<h1>Hello world</h1>
-		<p>Math exercises. Static site.</p>
-	</body>
-</html>
+<Base title="Math worksheets">
+  <h1>Math worksheets</h1>
+  <p>Choose a grade. Every page is built from the worksheet JSON.</p>
+  <ul>
+    {
+      grades.map((grade) => (
+        <li>
+          <a href={`/grade/${grade.id}`}>{grade.name}</a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

@@ -1,0 +1,46 @@
+{
+  "grades": [
+    {
+      "id": "1",
+      "name": "1st Grade",
+      "levels": [
+        {
+          "id": "1",
+          "name": "Level 1",
+          "file": "grade-1-level-1.json"
+        },
+        {
+          "id": "2",
+          "name": "Level 2",
+          "file": "grade-1-level-2.json"
+        },
+        {
+          "id": "3",
+          "name": "Level 3",
+          "file": "grade-1-level-3.json"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "2nd Grade",
+      "levels": [
+        {
+          "id": "1",
+          "name": "Level 1",
+          "file": "grade-2-level-1.json"
+        },
+        {
+          "id": "2",
+          "name": "Level 2",
+          "file": "grade-2-level-2.json"
+        },
+        {
+          "id": "3",
+          "name": "Level 3",
+          "file": "grade-2-level-3.json"
+        }
+      ]
+    }
+  ]
+}

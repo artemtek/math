@@ -1,0 +1,51 @@
+---
+description: Worksheet JSON layout, schema, and regeneration
+globs: src/data/**,src/lib/worksheets.ts
+alwaysApply: false
+---
+
+# Worksheet data
+
+Do **not** use a single monolithic `worksheets.json`. Data is split by **level**.
+
+## Files
+
+| Path | Role |
+|------|------|
+| `src/data/catalog.json` | Grades + levels (id, name, `file` basename only). No problems. |
+| `src/data/levels/grade-{g}-level-{l}.json` | All worksheets for one grade level. |
+| `src/data/generate-worksheets.mjs` | Source of truth for generation logic; writes catalog + level files. |
+
+Regenerate: `npm run generate:worksheets`
+
+## Schema
+
+- **One operator per worksheet** (`op`: `"+"` or `"-"`), not per problem.
+- **Problems** are `[a, b]` tuples (addition/subtraction operands). Answers are **not** stored in JSON.
+
+Level file shape:
+
+```json
+{
+  "gradeId": "1",
+  "levelId": "1",
+  "worksheets": [
+    { "id": "1", "name": "Worksheet 1", "op": "+", "problems": [[3, 5], [10, 0]] }
+  ]
+}
+```
+
+Each level has **10 worksheets**; each worksheet has **10 problems**.
+
+## App wiring
+
+- `src/lib/worksheets.ts` imports `catalog.json` + each level file, merges into `grades`, and exposes `getGrade` / `getLevel` / `getWorksheet` / `formatProblem(problem, op)`.
+- Pages use that module only—do not import level JSON from Astro pages directly.
+
+## Adding a grade or level
+
+1. Extend `grades` in `generate-worksheets.mjs` (include `kind` for problem recipes).
+2. Run `npm run generate:worksheets`.
+3. Add a static import and `worksheetsByLevel["g/l"]` entry in `worksheets.ts`.
+
+Filename pattern must stay `grade-{gradeId}-level-{levelId}.json` and match `catalog.json` `file` fields.

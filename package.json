@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "astro dev --host --port 8080",
     "build": "astro build",
+    "generate:worksheets": "node src/data/generate-worksheets.mjs",
     "preview": "astro preview --host --port 8080",
     "astro": "astro"
   },

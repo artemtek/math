@@ -1,0 +1,39 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import { getLevel, grades } from "../../../../lib/worksheets";
+
+export function getStaticPaths() {
+  return grades.flatMap((grade) =>
+    grade.levels.map((level) => ({
+      params: { grade: grade.id, level: level.id },
+    })),
+  );
+}
+
+const { grade: gradeId, level: levelId } = Astro.params;
+const grade = grades.find((item) => item.id === gradeId);
+const level = getLevel(gradeId!, levelId!);
+
+if (!grade || !level) {
+  return Astro.redirect("/");
+}
+---
+
+<Base title={`${grade.name} — ${level.name}`}>
+  <h1>{grade.name} — {level.name}</h1>
+  <p>
+    <a href={`/grade/${grade.id}`}>Back to {grade.name}</a>
+  </p>
+  <p>Choose a worksheet. Each worksheet has 10 problems.</p>
+  <ul>
+    {
+      level.worksheets.map((worksheet) => (
+        <li>
+          <a href={`/grade/${grade.id}/level/${level.id}/worksheet/${worksheet.id}`}>
+            {worksheet.name}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>
