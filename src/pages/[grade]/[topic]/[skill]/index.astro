@@ -1,0 +1,47 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
+import { getSkill, gradePath, topicPath, worksheetPath, grades } from "../../../../lib/worksheets";
+
+export function getStaticPaths() {
+  return grades.flatMap((grade) =>
+    grade.topics.flatMap((topic) =>
+      topic.skills.map((skill) => ({
+        params: { grade: grade.id, topic: topic.id, skill: skill.id },
+      })),
+    ),
+  );
+}
+
+const { grade: gradeId, topic: topicId, skill: skillId } = Astro.params;
+const grade = grades.find((g) => g.id === gradeId);
+const topic = grade?.topics.find((t) => t.id === topicId);
+const skill = getSkill(gradeId!, topicId!, skillId!);
+
+if (!grade || !topic || !skill) {
+  return Astro.redirect("/");
+}
+---
+
+<Base title={`${grade.name} — ${skill.name}`}>
+  <Breadcrumbs
+    crumbs={[
+      { href: "/", label: "Home" },
+      { href: gradePath(grade.id), label: grade.name },
+      { href: topicPath(grade.id, topic.id), label: topic.name },
+      { label: skill.name },
+    ]}
+  />
+  <h1>{skill.name}</h1>
+  <ul>
+    {
+      skill.worksheets.map((worksheet) => (
+        <li>
+          <a href={worksheetPath(grade.id, topic.id, skill.id, worksheet.id)}>
+            {worksheet.name}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

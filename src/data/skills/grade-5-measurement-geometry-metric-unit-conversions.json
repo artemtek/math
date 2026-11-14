@@ -1,0 +1,145 @@
+{
+  "gradeId": "grade-5",
+  "topicId": "measurement-geometry",
+  "skillId": "metric-unit-conversions",
+  "skillName": "Metric Conversions",
+  "topicName": "Measurement & Coordinate Geometry",
+  "gradeName": "Grade 5",
+  "worksheets": [
+    {
+      "id": "1",
+      "name": "Worksheet 1",
+      "op": "conv",
+      "problems": [
+        {
+          "t": "conv",
+          "d": "1 m = ___ cm",
+          "ans": 100
+        },
+        {
+          "t": "conv",
+          "d": "1 L = ___ mL",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 km = ___ m",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 kg = ___ g",
+          "ans": 1000
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Worksheet 2",
+      "op": "conv",
+      "problems": [
+        {
+          "t": "conv",
+          "d": "1 kg = ___ g",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 km = ___ m",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 L = ___ mL",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 m = ___ cm",
+          "ans": 100
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Worksheet 3",
+      "op": "conv",
+      "problems": [
+        {
+          "t": "conv",
+          "d": "1 km = ___ m",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 m = ___ cm",
+          "ans": 100
+        },
+        {
+          "t": "conv",
+          "d": "1 kg = ___ g",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 L = ___ mL",
+          "ans": 1000
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Worksheet 4",
+      "op": "conv",
+      "problems": [
+        {
+          "t": "conv",
+          "d": "1 L = ___ mL",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 m = ___ cm",
+          "ans": 100
+        },
+        {
+          "t": "conv",
+          "d": "1 kg = ___ g",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 km = ___ m",
+          "ans": 1000
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Worksheet 5",
+      "op": "conv",
+      "problems": [
+        {
+          "t": "conv",
+          "d": "1 kg = ___ g",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 m = ___ cm",
+          "ans": 100
+        },
+        {
+          "t": "conv",
+          "d": "1 L = ___ mL",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 km = ___ m",
+          "ans": 1000
+        }
+      ]
+    }
+  ]
+}

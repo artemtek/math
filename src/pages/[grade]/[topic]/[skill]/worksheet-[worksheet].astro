@@ -1,0 +1,91 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import Breadcrumbs from "../../../../components/Breadcrumbs.astro";
+import {
+  formatProblem,
+  getNextWorksheet,
+  getWorksheet,
+  gradePath,
+  problemInputType,
+  skillPath,
+  topicPath,
+  grades,
+} from "../../../../lib/worksheets";
+
+export function getStaticPaths() {
+  return grades.flatMap((grade) =>
+    grade.topics.flatMap((topic) =>
+      topic.skills.flatMap((skill) =>
+        skill.worksheets.map((worksheet) => ({
+          params: {
+            grade: grade.id,
+            topic: topic.id,
+            skill: skill.id,
+            worksheet: worksheet.id,
+          },
+        })),
+      ),
+    ),
+  );
+}
+
+const { grade: gradeId, topic: topicId, skill: skillId, worksheet: worksheetId } = Astro.params;
+const grade = grades.find((g) => g.id === gradeId);
+const topic = grade?.topics.find((t) => t.id === topicId);
+const skill = topic?.skills.find((s) => s.id === skillId);
+const worksheet = getWorksheet(gradeId!, topicId!, skillId!, worksheetId!);
+
+if (!grade || !topic || !skill || !worksheet) {
+  return Astro.redirect("/");
+}
+
+const next = getNextWorksheet(gradeId!, topicId!, skillId!, worksheetId!);
+---
+
+<Base title={`${skill.name} — ${worksheet.name}`}>
+  <Breadcrumbs
+    crumbs={[
+      { href: "/", label: "Home" },
+      { href: gradePath(grade.id), label: grade.name },
+      { href: topicPath(grade.id, topic.id), label: topic.name },
+      { href: skillPath(grade.id, topic.id, skill.id), label: skill.name },
+      { label: worksheet.name },
+    ]}
+  />
+  <h1>{worksheet.name}</h1>
+  <form id="worksheet-form">
+    <ol class="worksheet">
+      {
+        worksheet.problems.map((problem, index) => {
+          const inputType = problemInputType(problem);
+          return (
+            <li>
+              <label>
+                {formatProblem(problem, worksheet.op)}
+                <input
+                  name={`problem-${index}`}
+                  type={inputType}
+                  inputmode={inputType === "number" ? "numeric" : "text"}
+                  required
+                  autocomplete="off"
+                />
+              </label>
+              <span data-result-for={index}></span>
+            </li>
+          );
+        })
+      }
+    </ol>
+    <p class="actions">
+      <button type="submit">Check solutions</button>
+    </p>
+    <p id="summary"></p>
+  </form>
+  {next ? <p class="next"><a href={next.href}>Next: {next.label}</a></p> : null}
+  <script
+    is:inline
+    type="application/json"
+    id="worksheet-data"
+    set:html={JSON.stringify({ op: worksheet.op, problems: worksheet.problems })}
+  />
+</Base>

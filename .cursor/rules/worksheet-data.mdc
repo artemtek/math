@@ -6,46 +6,50 @@ alwaysApply: false
 
 # Worksheet data
 
-Do **not** use a single monolithic `worksheets.json`. Data is split by **level**.
+Hierarchy: **Grade → Topic → Skill → Worksheet** (5 worksheets per skill, 10 problems each).
 
 ## Files
 
 | Path | Role |
 |------|------|
-| `src/data/catalog.json` | Grades + levels (id, name, `file` basename only). No problems. |
-| `src/data/levels/grade-{g}-level-{l}.json` | All worksheets for one grade level. |
-| `src/data/generate-worksheets.mjs` | Source of truth for generation logic; writes catalog + level files. |
+| `src/data/curriculum.mjs` | K–5 curriculum tree + problem `recipe` per skill |
+| `src/data/problem-recipes.mjs` | Generator logic for all recipe types |
+| `src/data/curriculum.json` | Snapshot of curriculum (generated) |
+| `src/data/catalog.json` | Grades → topics → skills (`file` basename). Generated. |
+| `src/data/skills/{grade}-{topic}-{skill}.json` | Worksheets for one skill. Generated. |
+| `src/data/generate-worksheets.mjs` | Reads curriculum, writes catalog + skills |
 
 Regenerate: `npm run generate:worksheets`
 
 ## Schema
 
-- **One operator per worksheet** (`op`: `"+"` or `"-"`), not per problem.
-- **Problems** are `[a, b]` tuples (addition/subtraction operands). Answers are **not** stored in JSON.
+- **One operator per worksheet** (`op`: `"+"` or `"-"`).
+- **Problems** are `[a, b]` tuples. Answers are **not** stored in JSON.
 
-Level file shape:
+Skill file shape:
 
 ```json
 {
-  "gradeId": "1",
-  "levelId": "1",
+  "gradeId": "grade-1",
+  "topicId": "addition",
+  "skillId": "adding-1",
   "worksheets": [
-    { "id": "1", "name": "Worksheet 1", "op": "+", "problems": [[3, 5], [10, 0]] }
+    { "id": "1", "name": "Worksheet 1", "op": "+", "problems": [[3, 1], [7, 1]] }
   ]
 }
 ```
 
-Each level has **10 worksheets**; each worksheet has **10 problems**.
+## Worksheet progression (per skill)
+
+1–2: focus (target addend/subtrahend second). 3–4: commutative mix. 5: mix with prior skills in the topic. Review skills use mixed problems on all five sheets.
 
 ## App wiring
 
-- `src/lib/worksheets.ts` imports `catalog.json` + each level file, merges into `grades`, and exposes `getGrade` / `getLevel` / `getWorksheet` / `formatProblem(problem, op)`.
-- Pages use that module only—do not import level JSON from Astro pages directly.
+- `src/lib/worksheets.ts` uses `import.meta.glob` on `skills/*.json` and exposes navigation helpers.
+- Pages use that module only—do not import skill JSON from Astro pages directly.
 
-## Adding a grade or level
+## Adding curriculum
 
-1. Extend `grades` in `generate-worksheets.mjs` (include `kind` for problem recipes).
+1. Edit `curriculum.json` (topic/skill ids, names, `recipe`).
 2. Run `npm run generate:worksheets`.
-3. Add a static import and `worksheetsByLevel["g/l"]` entry in `worksheets.ts`.
-
-Filename pattern must stay `grade-{gradeId}-level-{levelId}.json` and match `catalog.json` `file` fields.
+3. Rebuild the site (`npm run build`). No manual imports needed in `worksheets.ts`.

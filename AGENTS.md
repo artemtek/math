@@ -1,16 +1,31 @@
 This project is a math worksheet website built with Astro. It provides printable or interactive math practice content for learners.
 
-## Worksheet data
+## Curriculum hierarchy
 
-Structured content lives under `src/data/` (not one big JSON file):
+**Grade → Topic → Skill → Worksheet** (never “Level” under a grade).
 
-- **`catalog.json`** — grade/level navigation (`id`, `name`, `file` per level).
-- **`levels/grade-{g}-level-{l}.json`** — worksheets for that level only.
-- **`generate-worksheets.mjs`** — writes both; run `npm run generate:worksheets`.
+- **`src/data/curriculum.mjs`** — source of truth for the K–5 curriculum tree and per-skill `recipe` configs (also emitted as `curriculum.json` on generate).
+- **`src/data/problem-recipes.mjs`** — problem generators (5-worksheet arc per skill).
+- **`src/data/catalog.json`** — navigation index (generated).
+- **`src/data/skills/{grade}-{topic}-{skill}.json`** — five worksheets per skill (generated).
+- **`src/data/generate-worksheets.mjs`** — reads curriculum, writes catalog + skill files. Run `npm run generate:worksheets`.
 
-Schema: each worksheet has a single `op` (`+` or `-`); each problem is `[a, b]` (no answers in JSON). See `.cursor/rules/worksheet-data.mdc` for full conventions.
+Schema: each worksheet has one `op` (`+` or `-`); each problem is `[a, b]`. Answers are not in JSON (checked client-side via `public/app.js`).
 
-Runtime: `src/lib/worksheets.ts` merges catalog + level files into `grades` for pages.
+Runtime: `src/lib/worksheets.ts` merges catalog + skill JSON for pages.
+
+## Static assets
+
+- `public/style.css` — shared styles (one cached file for all pages).
+- `public/app.js` — worksheet checker (reads `#worksheet-data` JSON on worksheet pages).
+
+## URLs (static `build.format: 'file'`)
+
+- `/index.html` — home
+- `/grade-1.html` — grade hub
+- `/grade-1/addition.html` — topic hub
+- `/grade-1/addition/adding-1.html` — skill hub (worksheets 1–5)
+- `/grade-1/addition/adding-1/worksheet-1.html` — worksheet
 
 ## Development
 

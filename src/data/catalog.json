@@ -1,44 +1,878 @@
 {
   "grades": [
     {
-      "id": "1",
-      "name": "1st Grade",
-      "levels": [
+      "id": "kindergarten",
+      "name": "Kindergarten",
+      "topics": [
         {
-          "id": "1",
-          "name": "Level 1",
-          "file": "grade-1-level-1.json"
+          "id": "counting-number-sense",
+          "name": "Counting & Number Sense",
+          "skills": [
+            {
+              "id": "counting-plus-1",
+              "name": "Adding 1 within 10",
+              "op": "+",
+              "file": "kindergarten-counting-number-sense-counting-plus-1.json"
+            },
+            {
+              "id": "adding-zero",
+              "name": "Adding 0 within 10",
+              "op": "+",
+              "file": "kindergarten-counting-number-sense-adding-zero.json"
+            },
+            {
+              "id": "making-5",
+              "name": "Making 5",
+              "op": "+",
+              "file": "kindergarten-counting-number-sense-making-5.json"
+            },
+            {
+              "id": "making-10",
+              "name": "Making 10",
+              "op": "+",
+              "file": "kindergarten-counting-number-sense-making-10.json"
+            },
+            {
+              "id": "comparing-numbers-to-10",
+              "name": "Comparing Numbers to 10",
+              "op": "cmp",
+              "file": "kindergarten-counting-number-sense-comparing-numbers-to-10.json"
+            }
+          ]
         },
         {
-          "id": "2",
-          "name": "Level 2",
-          "file": "grade-1-level-2.json"
-        },
-        {
-          "id": "3",
-          "name": "Level 3",
-          "file": "grade-1-level-3.json"
+          "id": "early-add-sub",
+          "name": "Early Addition & Subtraction (Within 5 & 10)",
+          "skills": [
+            {
+              "id": "adding-within-5",
+              "name": "Addition within 5",
+              "op": "+",
+              "file": "kindergarten-early-add-sub-adding-within-5.json"
+            },
+            {
+              "id": "subtracting-1-within-5",
+              "name": "Subtracting 1 within 5",
+              "op": "-",
+              "file": "kindergarten-early-add-sub-subtracting-1-within-5.json"
+            },
+            {
+              "id": "subtracting-within-5",
+              "name": "Subtraction within 5",
+              "op": "-",
+              "file": "kindergarten-early-add-sub-subtracting-within-5.json"
+            },
+            {
+              "id": "adding-within-10",
+              "name": "Addition within 10",
+              "op": "+",
+              "file": "kindergarten-early-add-sub-adding-within-10.json"
+            },
+            {
+              "id": "subtracting-within-10",
+              "name": "Subtraction within 10",
+              "op": "-",
+              "file": "kindergarten-early-add-sub-subtracting-within-10.json"
+            },
+            {
+              "id": "review-k-math",
+              "name": "Master Review: Kindergarten Math",
+              "op": "mix",
+              "file": "kindergarten-early-add-sub-review-k-math.json"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "2",
-      "name": "2nd Grade",
-      "levels": [
+      "id": "grade-1",
+      "name": "Grade 1",
+      "topics": [
         {
-          "id": "1",
-          "name": "Level 1",
-          "file": "grade-2-level-1.json"
+          "id": "single-digit-addition",
+          "name": "Single-Digit Addition (+1 to +10)",
+          "skills": [
+            {
+              "id": "adding-1",
+              "name": "Adding 1",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-1.json"
+            },
+            {
+              "id": "adding-2",
+              "name": "Adding 2",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-2.json"
+            },
+            {
+              "id": "adding-3",
+              "name": "Adding 3",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-3.json"
+            },
+            {
+              "id": "review-add-1-to-3",
+              "name": "Review: +1 to +3",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-review-add-1-to-3.json"
+            },
+            {
+              "id": "adding-4",
+              "name": "Adding 4",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-4.json"
+            },
+            {
+              "id": "adding-5",
+              "name": "Adding 5",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-5.json"
+            },
+            {
+              "id": "review-add-1-to-5",
+              "name": "Review: +1 to +5",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-review-add-1-to-5.json"
+            },
+            {
+              "id": "doubles",
+              "name": "Doubles",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-doubles.json"
+            },
+            {
+              "id": "doubles-plus-1",
+              "name": "Near Doubles",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-doubles-plus-1.json"
+            },
+            {
+              "id": "adding-6",
+              "name": "Adding 6",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-6.json"
+            },
+            {
+              "id": "adding-7",
+              "name": "Adding 7",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-7.json"
+            },
+            {
+              "id": "adding-8",
+              "name": "Adding 8",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-8.json"
+            },
+            {
+              "id": "adding-9",
+              "name": "Adding 9",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-9.json"
+            },
+            {
+              "id": "adding-10",
+              "name": "Adding 10",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-adding-10.json"
+            },
+            {
+              "id": "addition-within-20",
+              "name": "Addition Facts within 20",
+              "op": "+",
+              "file": "grade-1-single-digit-addition-addition-within-20.json"
+            }
+          ]
         },
         {
-          "id": "2",
-          "name": "Level 2",
-          "file": "grade-2-level-2.json"
+          "id": "single-digit-subtraction",
+          "name": "Single-Digit Subtraction (-1 to -10)",
+          "skills": [
+            {
+              "id": "subtracting-1",
+              "name": "Subtracting 1",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtracting-1.json"
+            },
+            {
+              "id": "subtracting-2",
+              "name": "Subtracting 2",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtracting-2.json"
+            },
+            {
+              "id": "subtracting-3",
+              "name": "Subtracting 3",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtracting-3.json"
+            },
+            {
+              "id": "review-sub-1-to-3",
+              "name": "Review: -1 to -3",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-review-sub-1-to-3.json"
+            },
+            {
+              "id": "subtracting-4-and-5",
+              "name": "Subtracting 4 & 5",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtracting-4-and-5.json"
+            },
+            {
+              "id": "subtracting-from-10",
+              "name": "Subtracting from 10",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtracting-from-10.json"
+            },
+            {
+              "id": "subtracting-6-to-9",
+              "name": "Subtracting 6 to 9",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtracting-6-to-9.json"
+            },
+            {
+              "id": "subtraction-within-20",
+              "name": "Subtraction Facts within 20",
+              "op": "-",
+              "file": "grade-1-single-digit-subtraction-subtraction-within-20.json"
+            }
+          ]
         },
         {
-          "id": "3",
-          "name": "Level 3",
-          "file": "grade-2-level-3.json"
+          "id": "place-value-basics",
+          "name": "Place Value & Two-Digit Basics",
+          "skills": [
+            {
+              "id": "missing-addends-within-20",
+              "name": "Missing Addends within 20",
+              "op": "+",
+              "file": "grade-1-place-value-basics-missing-addends-within-20.json"
+            },
+            {
+              "id": "adding-three-numbers",
+              "name": "Adding Three Single-Digit Numbers",
+              "op": "+",
+              "file": "grade-1-place-value-basics-adding-three-numbers.json"
+            },
+            {
+              "id": "adding-tens",
+              "name": "Adding Multiples of 10",
+              "op": "+",
+              "file": "grade-1-place-value-basics-adding-tens.json"
+            },
+            {
+              "id": "subtracting-tens",
+              "name": "Subtracting Multiples of 10",
+              "op": "-",
+              "file": "grade-1-place-value-basics-subtracting-tens.json"
+            },
+            {
+              "id": "two-digit-plus-one-digit-no-carry",
+              "name": "Two-Digit + One-Digit, No Regrouping",
+              "op": "+",
+              "file": "grade-1-place-value-basics-two-digit-plus-one-digit-no-carry.json"
+            },
+            {
+              "id": "comparing-two-digit-numbers",
+              "name": "Comparing Two-Digit Numbers",
+              "op": "cmp",
+              "file": "grade-1-place-value-basics-comparing-two-digit-numbers.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-2",
+      "name": "Grade 2",
+      "topics": [
+        {
+          "id": "two-digit-addition",
+          "name": "Two-Digit Addition",
+          "skills": [
+            {
+              "id": "two-digit-plus-one-digit-carry",
+              "name": "Two-Digit + One-Digit with Regrouping",
+              "op": "+",
+              "file": "grade-2-two-digit-addition-two-digit-plus-one-digit-carry.json"
+            },
+            {
+              "id": "two-digit-addition-no-carry",
+              "name": "Two-Digit + Two-Digit, No Regrouping",
+              "op": "+",
+              "file": "grade-2-two-digit-addition-two-digit-addition-no-carry.json"
+            },
+            {
+              "id": "two-digit-addition-carry",
+              "name": "Two-Digit + Two-Digit with Regrouping",
+              "op": "+",
+              "file": "grade-2-two-digit-addition-two-digit-addition-carry.json"
+            },
+            {
+              "id": "adding-three-two-digit-numbers",
+              "name": "Adding Three Two-Digit Numbers",
+              "op": "+",
+              "file": "grade-2-two-digit-addition-adding-three-two-digit-numbers.json"
+            }
+          ]
+        },
+        {
+          "id": "two-digit-subtraction",
+          "name": "Two-Digit Subtraction",
+          "skills": [
+            {
+              "id": "two-digit-minus-one-digit-no-borrow",
+              "name": "Two-Digit - One-Digit, No Regrouping",
+              "op": "-",
+              "file": "grade-2-two-digit-subtraction-two-digit-minus-one-digit-no-borrow.json"
+            },
+            {
+              "id": "two-digit-minus-one-digit-borrow",
+              "name": "Two-Digit - One-Digit with Regrouping",
+              "op": "-",
+              "file": "grade-2-two-digit-subtraction-two-digit-minus-one-digit-borrow.json"
+            },
+            {
+              "id": "two-digit-subtraction-no-borrow",
+              "name": "Two-Digit - Two-Digit, No Regrouping",
+              "op": "-",
+              "file": "grade-2-two-digit-subtraction-two-digit-subtraction-no-borrow.json"
+            },
+            {
+              "id": "two-digit-subtraction-borrow",
+              "name": "Two-Digit - Two-Digit with Regrouping",
+              "op": "-",
+              "file": "grade-2-two-digit-subtraction-two-digit-subtraction-borrow.json"
+            }
+          ]
+        },
+        {
+          "id": "three-digit-place-value",
+          "name": "Three-Digit Numbers & Place Value",
+          "skills": [
+            {
+              "id": "place-value-hundreds",
+              "name": "Expanded Form & Place Value to 1,000",
+              "op": "pv",
+              "file": "grade-2-three-digit-place-value-place-value-hundreds.json"
+            },
+            {
+              "id": "skip-counting",
+              "name": "Skip Counting by 5s, 10s, and 100s",
+              "op": "seq",
+              "file": "grade-2-three-digit-place-value-skip-counting.json"
+            },
+            {
+              "id": "adding-10-and-100",
+              "name": "Mentally Adding 10 or 100",
+              "op": "+",
+              "file": "grade-2-three-digit-place-value-adding-10-and-100.json"
+            },
+            {
+              "id": "subtracting-10-and-100",
+              "name": "Mentally Subtracting 10 or 100",
+              "op": "-",
+              "file": "grade-2-three-digit-place-value-subtracting-10-and-100.json"
+            },
+            {
+              "id": "three-digit-addition-no-carry",
+              "name": "Three-Digit Addition, No Regrouping",
+              "op": "+",
+              "file": "grade-2-three-digit-place-value-three-digit-addition-no-carry.json"
+            },
+            {
+              "id": "three-digit-addition-carry",
+              "name": "Three-Digit Addition with Regrouping",
+              "op": "+",
+              "file": "grade-2-three-digit-place-value-three-digit-addition-carry.json"
+            },
+            {
+              "id": "three-digit-subtraction-no-borrow",
+              "name": "Three-Digit Subtraction, No Regrouping",
+              "op": "-",
+              "file": "grade-2-three-digit-place-value-three-digit-subtraction-no-borrow.json"
+            },
+            {
+              "id": "three-digit-subtraction-borrow",
+              "name": "Three-Digit Subtraction with Regrouping",
+              "op": "-",
+              "file": "grade-2-three-digit-place-value-three-digit-subtraction-borrow.json"
+            },
+            {
+              "id": "subtraction-across-zeros-3-digit",
+              "name": "Subtracting Across Zeros",
+              "op": "-",
+              "file": "grade-2-three-digit-place-value-subtraction-across-zeros-3-digit.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-3",
+      "name": "Grade 3",
+      "topics": [
+        {
+          "id": "multiplication-facts",
+          "name": "Multiplication Facts (0 to 12)",
+          "skills": [
+            {
+              "id": "multiply-by-0-and-1",
+              "name": "Multiplying by 0 & 1",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-0-and-1.json"
+            },
+            {
+              "id": "multiply-by-2",
+              "name": "Multiplying by 2",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-2.json"
+            },
+            {
+              "id": "multiply-by-5",
+              "name": "Multiplying by 5",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-5.json"
+            },
+            {
+              "id": "multiply-by-10",
+              "name": "Multiplying by 10",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-10.json"
+            },
+            {
+              "id": "review-mult-2-5-10",
+              "name": "Review: x2, x5, x10",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-review-mult-2-5-10.json"
+            },
+            {
+              "id": "multiply-by-3",
+              "name": "Multiplying by 3",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-3.json"
+            },
+            {
+              "id": "multiply-by-4",
+              "name": "Multiplying by 4",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-4.json"
+            },
+            {
+              "id": "review-mult-0-to-5",
+              "name": "Review: x0 to x5",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-review-mult-0-to-5.json"
+            },
+            {
+              "id": "multiply-by-6",
+              "name": "Multiplying by 6",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-6.json"
+            },
+            {
+              "id": "multiply-by-7",
+              "name": "Multiplying by 7",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-7.json"
+            },
+            {
+              "id": "multiply-by-8",
+              "name": "Multiplying by 8",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-8.json"
+            },
+            {
+              "id": "multiply-by-9",
+              "name": "Multiplying by 9",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-9.json"
+            },
+            {
+              "id": "multiply-by-11-and-12",
+              "name": "Multiplying by 11 & 12",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-multiply-by-11-and-12.json"
+            },
+            {
+              "id": "master-review-multiplication",
+              "name": "Master Review: Multiplication Facts",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-master-review-multiplication.json"
+            },
+            {
+              "id": "missing-factors",
+              "name": "Missing Factors",
+              "op": "*",
+              "file": "grade-3-multiplication-facts-missing-factors.json"
+            }
+          ]
+        },
+        {
+          "id": "division-facts",
+          "name": "Division Facts (1 to 12)",
+          "skills": [
+            {
+              "id": "divide-by-2-5-10",
+              "name": "Dividing by 2, 5, and 10",
+              "op": "/",
+              "file": "grade-3-division-facts-divide-by-2-5-10.json"
+            },
+            {
+              "id": "divide-by-3-and-4",
+              "name": "Dividing by 3 and 4",
+              "op": "/",
+              "file": "grade-3-division-facts-divide-by-3-and-4.json"
+            },
+            {
+              "id": "divide-by-6-and-7",
+              "name": "Dividing by 6 and 7",
+              "op": "/",
+              "file": "grade-3-division-facts-divide-by-6-and-7.json"
+            },
+            {
+              "id": "divide-by-8-and-9",
+              "name": "Dividing by 8 and 9",
+              "op": "/",
+              "file": "grade-3-division-facts-divide-by-8-and-9.json"
+            },
+            {
+              "id": "divide-by-11-and-12",
+              "name": "Dividing by 11 and 12",
+              "op": "/",
+              "file": "grade-3-division-facts-divide-by-11-and-12.json"
+            },
+            {
+              "id": "master-review-division",
+              "name": "Master Review: Division Facts",
+              "op": "/",
+              "file": "grade-3-division-facts-master-review-division.json"
+            }
+          ]
+        },
+        {
+          "id": "multi-digit-rounding",
+          "name": "Multi-Digit Arithmetic & Rounding",
+          "skills": [
+            {
+              "id": "rounding-to-10-and-100",
+              "name": "Rounding to the Nearest 10 & 100",
+              "op": "rnd",
+              "file": "grade-3-multi-digit-rounding-rounding-to-10-and-100.json"
+            },
+            {
+              "id": "multiply-by-multiples-of-10",
+              "name": "Multiplying by Multiples of 10",
+              "op": "*",
+              "file": "grade-3-multi-digit-rounding-multiply-by-multiples-of-10.json"
+            },
+            {
+              "id": "four-digit-addition-subtraction",
+              "name": "Four-Digit Addition & Subtraction",
+              "op": "mix",
+              "file": "grade-3-multi-digit-rounding-four-digit-addition-subtraction.json"
+            }
+          ]
+        },
+        {
+          "id": "intro-fractions",
+          "name": "Introduction to Fractions",
+          "skills": [
+            {
+              "id": "equivalent-fractions-basic",
+              "name": "Basic Equivalent Fractions",
+              "op": "frac",
+              "file": "grade-3-intro-fractions-equivalent-fractions-basic.json"
+            },
+            {
+              "id": "comparing-fractions-same-denom",
+              "name": "Comparing Fractions (Same Denominator)",
+              "op": "frac",
+              "file": "grade-3-intro-fractions-comparing-fractions-same-denom.json"
+            },
+            {
+              "id": "comparing-fractions-same-numer",
+              "name": "Comparing Fractions (Same Numerator)",
+              "op": "frac",
+              "file": "grade-3-intro-fractions-comparing-fractions-same-numer.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-4",
+      "name": "Grade 4",
+      "topics": [
+        {
+          "id": "multi-digit-multiplication",
+          "name": "Multi-Digit Multiplication",
+          "skills": [
+            {
+              "id": "multiply-by-10-100-1000",
+              "name": "Multiplying by 10, 100, and 1,000",
+              "op": "*",
+              "file": "grade-4-multi-digit-multiplication-multiply-by-10-100-1000.json"
+            },
+            {
+              "id": "multiply-2-digit-by-1-digit",
+              "name": "2-Digit x 1-Digit Multiplication",
+              "op": "*",
+              "file": "grade-4-multi-digit-multiplication-multiply-2-digit-by-1-digit.json"
+            },
+            {
+              "id": "multiply-3-and-4-digit-by-1-digit",
+              "name": "3- & 4-Digit x 1-Digit Multiplication",
+              "op": "*",
+              "file": "grade-4-multi-digit-multiplication-multiply-3-and-4-digit-by-1-digit.json"
+            },
+            {
+              "id": "multiply-2-digit-by-2-digit",
+              "name": "2-Digit x 2-Digit Multiplication",
+              "op": "*",
+              "file": "grade-4-multi-digit-multiplication-multiply-2-digit-by-2-digit.json"
+            }
+          ]
+        },
+        {
+          "id": "long-division-factors",
+          "name": "Long Division & Factors",
+          "skills": [
+            {
+              "id": "division-with-remainders-basic",
+              "name": "Basic Division with Remainders",
+              "op": "/",
+              "file": "grade-4-long-division-factors-division-with-remainders-basic.json"
+            },
+            {
+              "id": "divide-2-digit-by-1-digit",
+              "name": "2-Digit ÷ 1-Digit Division",
+              "op": "/",
+              "file": "grade-4-long-division-factors-divide-2-digit-by-1-digit.json"
+            },
+            {
+              "id": "divide-3-and-4-digit-by-1-digit",
+              "name": "3- & 4-Digit ÷ 1-Digit Long Division",
+              "op": "/",
+              "file": "grade-4-long-division-factors-divide-3-and-4-digit-by-1-digit.json"
+            },
+            {
+              "id": "factors-and-multiples",
+              "name": "Identifying Factors & Multiples",
+              "op": "num",
+              "file": "grade-4-long-division-factors-factors-and-multiples.json"
+            },
+            {
+              "id": "prime-vs-composite",
+              "name": "Prime vs. Composite Numbers",
+              "op": "num",
+              "file": "grade-4-long-division-factors-prime-vs-composite.json"
+            }
+          ]
+        },
+        {
+          "id": "fractions-mixed",
+          "name": "Fractions & Mixed Numbers",
+          "skills": [
+            {
+              "id": "simplifying-fractions",
+              "name": "Simplifying Fractions",
+              "op": "frac",
+              "file": "grade-4-fractions-mixed-simplifying-fractions.json"
+            },
+            {
+              "id": "improper-to-mixed",
+              "name": "Improper to Mixed Numbers",
+              "op": "frac",
+              "file": "grade-4-fractions-mixed-improper-to-mixed.json"
+            },
+            {
+              "id": "mixed-to-improper",
+              "name": "Mixed to Improper Fractions",
+              "op": "frac",
+              "file": "grade-4-fractions-mixed-mixed-to-improper.json"
+            },
+            {
+              "id": "add-sub-fractions-like-denom",
+              "name": "Add & Subtract Fractions (Like Denominator)",
+              "op": "frac",
+              "file": "grade-4-fractions-mixed-add-sub-fractions-like-denom.json"
+            },
+            {
+              "id": "add-sub-mixed-numbers-like-denom",
+              "name": "Add & Subtract Mixed Numbers (Like Denominator)",
+              "op": "frac",
+              "file": "grade-4-fractions-mixed-add-sub-mixed-numbers-like-denom.json"
+            },
+            {
+              "id": "multiply-fraction-by-whole-number",
+              "name": "Fraction x Whole Number",
+              "op": "frac",
+              "file": "grade-4-fractions-mixed-multiply-fraction-by-whole-number.json"
+            }
+          ]
+        },
+        {
+          "id": "intro-decimals",
+          "name": "Introduction to Decimals",
+          "skills": [
+            {
+              "id": "fractions-to-decimals-tenths-hundredths",
+              "name": "Tenths & Hundredths as Decimals",
+              "op": "dec",
+              "file": "grade-4-intro-decimals-fractions-to-decimals-tenths-hundredths.json"
+            },
+            {
+              "id": "comparing-decimals",
+              "name": "Comparing Decimals to Hundredths",
+              "op": "cmp",
+              "file": "grade-4-intro-decimals-comparing-decimals.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-5",
+      "name": "Grade 5",
+      "topics": [
+        {
+          "id": "advanced-whole-number",
+          "name": "Advanced Whole Number Operations",
+          "skills": [
+            {
+              "id": "multiply-3-digit-by-2-digit",
+              "name": "3-Digit x 2-Digit Multiplication",
+              "op": "*",
+              "file": "grade-5-advanced-whole-number-multiply-3-digit-by-2-digit.json"
+            },
+            {
+              "id": "divide-by-2-digit-divisors",
+              "name": "Long Division with 2-Digit Divisors",
+              "op": "/",
+              "file": "grade-5-advanced-whole-number-divide-by-2-digit-divisors.json"
+            },
+            {
+              "id": "powers-of-10",
+              "name": "Powers of 10 & Exponents",
+              "op": "pow",
+              "file": "grade-5-advanced-whole-number-powers-of-10.json"
+            },
+            {
+              "id": "order-of-operations-pemdas",
+              "name": "Order of Operations (PEMDAS)",
+              "op": "mix",
+              "file": "grade-5-advanced-whole-number-order-of-operations-pemdas.json"
+            }
+          ]
+        },
+        {
+          "id": "fraction-operations",
+          "name": "Fraction Operations (Unlike Denominators)",
+          "skills": [
+            {
+              "id": "add-fractions-unlike-denom",
+              "name": "Adding Fractions (Unlike Denominators)",
+              "op": "frac",
+              "file": "grade-5-fraction-operations-add-fractions-unlike-denom.json"
+            },
+            {
+              "id": "sub-fractions-unlike-denom",
+              "name": "Subtracting Fractions (Unlike Denominators)",
+              "op": "frac",
+              "file": "grade-5-fraction-operations-sub-fractions-unlike-denom.json"
+            },
+            {
+              "id": "add-sub-mixed-numbers-unlike-denom",
+              "name": "Mixed Numbers (Unlike Denominators)",
+              "op": "frac",
+              "file": "grade-5-fraction-operations-add-sub-mixed-numbers-unlike-denom.json"
+            },
+            {
+              "id": "multiply-fractions",
+              "name": "Multiplying Two Fractions",
+              "op": "frac",
+              "file": "grade-5-fraction-operations-multiply-fractions.json"
+            },
+            {
+              "id": "multiply-mixed-numbers",
+              "name": "Multiplying Mixed Numbers",
+              "op": "frac",
+              "file": "grade-5-fraction-operations-multiply-mixed-numbers.json"
+            },
+            {
+              "id": "divide-unit-fractions-and-whole-numbers",
+              "name": "Unit Fractions & Whole Numbers",
+              "op": "frac",
+              "file": "grade-5-fraction-operations-divide-unit-fractions-and-whole-numbers.json"
+            }
+          ]
+        },
+        {
+          "id": "decimal-operations",
+          "name": "Decimal Operations",
+          "skills": [
+            {
+              "id": "rounding-decimals",
+              "name": "Rounding Decimals",
+              "op": "rnd",
+              "file": "grade-5-decimal-operations-rounding-decimals.json"
+            },
+            {
+              "id": "add-decimals",
+              "name": "Adding Decimals",
+              "op": "+",
+              "file": "grade-5-decimal-operations-add-decimals.json"
+            },
+            {
+              "id": "sub-decimals",
+              "name": "Subtracting Decimals",
+              "op": "-",
+              "file": "grade-5-decimal-operations-sub-decimals.json"
+            },
+            {
+              "id": "multiply-decimals",
+              "name": "Multiplying Decimals",
+              "op": "*",
+              "file": "grade-5-decimal-operations-multiply-decimals.json"
+            },
+            {
+              "id": "divide-decimals-by-whole-numbers",
+              "name": "Dividing Decimals by Whole Numbers",
+              "op": "/",
+              "file": "grade-5-decimal-operations-divide-decimals-by-whole-numbers.json"
+            },
+            {
+              "id": "divide-decimals-by-decimals",
+              "name": "Dividing Decimals by Decimals",
+              "op": "/",
+              "file": "grade-5-decimal-operations-divide-decimals-by-decimals.json"
+            }
+          ]
+        },
+        {
+          "id": "measurement-geometry",
+          "name": "Measurement & Coordinate Geometry",
+          "skills": [
+            {
+              "id": "metric-unit-conversions",
+              "name": "Metric Conversions",
+              "op": "conv",
+              "file": "grade-5-measurement-geometry-metric-unit-conversions.json"
+            },
+            {
+              "id": "customary-unit-conversions",
+              "name": "U.S. Customary Conversions",
+              "op": "conv",
+              "file": "grade-5-measurement-geometry-customary-unit-conversions.json"
+            },
+            {
+              "id": "volume-rectangular-prisms",
+              "name": "Volume of Rectangular Prisms",
+              "op": "geo",
+              "file": "grade-5-measurement-geometry-volume-rectangular-prisms.json"
+            }
+          ]
         }
       ]
     }

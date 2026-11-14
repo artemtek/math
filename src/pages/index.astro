@@ -1,16 +1,15 @@
 ---
 import Base from "../layouts/Base.astro";
-import { grades } from "../lib/worksheets";
+import { gradePath, grades } from "../lib/worksheets";
 ---
 
-<Base title="Math worksheets">
-  <h1>Math worksheets</h1>
-  <p>Choose a grade. Every page is built from the worksheet JSON.</p>
+<Base title="Math Worksheets">
+  <h1>Math Worksheets</h1>
   <ul>
     {
       grades.map((grade) => (
         <li>
-          <a href={`/grade/${grade.id}`}>{grade.name}</a>
+          <a href={gradePath(grade.id)}>{grade.name}</a>
         </li>
       ))
     }

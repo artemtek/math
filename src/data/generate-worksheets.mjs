@@ -1,9 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { curriculum } from "./curriculum.mjs";
+import { makeWorksheetProblems } from "./problem-recipes.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const levelsDir = path.join(here, "levels");
+const skillsDir = path.join(here, "skills");
 
 function mulberry32(seed) {
   return function () {
@@ -14,107 +16,76 @@ function mulberry32(seed) {
   };
 }
 
-function int(rand, min, max) {
-  return min + Math.floor(rand() * (max - min + 1));
-}
-
-function pairAddWithin(rand, maxSum, minA = 0) {
-  const a = int(rand, minA, maxSum);
-  const b = int(rand, 0, maxSum - a);
-  return [a, b];
-}
-
-function pairAddRange(rand, min, max) {
-  return [int(rand, min, max), int(rand, min, max)];
-}
-
-function pairSubtract(rand, max) {
-  const a = int(rand, 1, max);
-  const b = int(rand, 0, a);
-  return [a, b];
-}
-
-function worksheetOp(rand, kind) {
-  if (kind === "g2l2") return "-";
-  if (kind === "g2l3") return rand() < 0.5 ? "+" : "-";
-  return "+";
-}
-
-function makeProblems(rand, kind, op) {
-  const problems = [];
-  const seen = new Set();
-  let guard = 0;
-  while (problems.length < 10 && guard < 500) {
-    guard += 1;
-    let pair;
-    if (op === "+") {
-      if (kind === "g1l1") pair = pairAddWithin(rand, 10);
-      else if (kind === "g1l2") pair = pairAddWithin(rand, 20);
-      else if (kind === "g1l3") pair = pairAddRange(rand, 6, 20);
-      else if (kind === "g2l1") pair = pairAddRange(rand, 10, 50);
-      else pair = pairAddRange(rand, 10, 99);
-    } else {
-      const max = kind === "g2l2" ? 50 : 99;
-      pair = pairSubtract(rand, max);
-    }
-
-    const key = `${pair[0]}${op}${pair[1]}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    problems.push(pair);
+function hashSeed(...parts) {
+  let seed = 0;
+  for (const p of parts) {
+    for (const ch of String(p)) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
   }
-  return problems;
+  return seed || 1;
 }
 
-const grades = [
-  {
-    id: "1",
-    name: "1st Grade",
-    levels: [
-      { id: "1", name: "Level 1", kind: "g1l1" },
-      { id: "2", name: "Level 2", kind: "g1l2" },
-      { id: "3", name: "Level 3", kind: "g1l3" },
-    ],
-  },
-  {
-    id: "2",
-    name: "2nd Grade",
-    levels: [
-      { id: "1", name: "Level 1", kind: "g2l1" },
-      { id: "2", name: "Level 2", kind: "g2l2" },
-      { id: "3", name: "Level 3", kind: "g2l3" },
-    ],
-  },
-];
+function skillFileName(gradeId, topicId, skillId) {
+  return `${gradeId}-${topicId}-${skillId}.json`;
+}
 
-fs.mkdirSync(levelsDir, { recursive: true });
+fs.mkdirSync(skillsDir, { recursive: true });
+for (const name of fs.readdirSync(skillsDir)) {
+  if (name.endsWith(".json")) fs.unlinkSync(path.join(skillsDir, name));
+}
 
-const catalog = {
-  grades: grades.map((grade) => ({
-    id: grade.id,
-    name: grade.name,
-    levels: grade.levels.map((level) => {
-      const file = `grade-${grade.id}-level-${level.id}.json`;
-      const rand = mulberry32(Number(grade.id) * 100 + Number(level.id) * 17);
-      const worksheets = Array.from({ length: 10 }, (_, i) => {
-        const op = worksheetOp(rand, level.kind);
+const catalog = { grades: [] };
+
+for (const grade of curriculum.grades) {
+  const catalogGrade = { id: grade.id, name: grade.name, topics: [] };
+
+  for (const topic of grade.topics) {
+    const catalogTopic = { id: topic.id, name: topic.name, skills: [] };
+
+    topic.skills.forEach((skill, skillIndex) => {
+      const file = skillFileName(grade.id, topic.id, skill.id);
+      const rand = mulberry32(hashSeed(grade.id, topic.id, skill.id));
+
+      const worksheets = Array.from({ length: 5 }, (_, i) => {
+        const worksheetNum = i + 1;
         return {
-          id: String(i + 1),
-          name: `Worksheet ${i + 1}`,
-          op,
-          problems: makeProblems(rand, level.kind, op),
+          id: String(worksheetNum),
+          name: `Worksheet ${worksheetNum}`,
+          op: skill.op,
+          problems: makeWorksheetProblems(rand, skill, worksheetNum, topic.skills, skillIndex),
         };
       });
 
-      const levelPath = path.join(levelsDir, file);
       fs.writeFileSync(
-        levelPath,
-        JSON.stringify({ gradeId: grade.id, levelId: level.id, worksheets }, null, 2) + "\n",
+        path.join(skillsDir, file),
+        JSON.stringify(
+          {
+            gradeId: grade.id,
+            topicId: topic.id,
+            skillId: skill.id,
+            skillName: skill.name,
+            topicName: topic.name,
+            gradeName: grade.name,
+            worksheets,
+          },
+          null,
+          2,
+        ) + "\n",
       );
 
-      return { id: level.id, name: level.name, file };
-    }),
-  })),
-};
+      catalogTopic.skills.push({ id: skill.id, name: skill.name, op: skill.op, file });
+    });
+
+    catalogGrade.topics.push(catalogTopic);
+  }
+
+  catalog.grades.push(catalogGrade);
+}
 
 fs.writeFileSync(path.join(here, "catalog.json"), JSON.stringify(catalog, null, 2) + "\n");
+fs.writeFileSync(
+  path.join(here, "curriculum.json"),
+  JSON.stringify({ grades: curriculum.grades }, null, 2) + "\n",
+);
+console.log(
+  `Wrote curriculum.json, catalog, and ${catalog.grades.reduce((n, g) => n + g.topics.reduce((m, t) => m + t.skills.length, 0), 0)} skills to ${skillsDir}`,
+);
