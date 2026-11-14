@@ -1,0 +1,13 @@
+tiny features:
+- progress/completion bar (14/20)
+- easy way to choose level of difficulty (maybe a horizontal slider wheel style)
+
+
+overall idea:
+- zero friction
+- mobile first
+- no ads
+- no login
+
+
+
