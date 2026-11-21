@@ -133,7 +133,7 @@ function equationColumns(tokens: Token[]): Token[] | null {
                 autocapitalize="off"
                 spellcheck="false"
                 aria-label={`Answer for problem ${index + 1}`}
-              /><span class="feedback" data-result-for={index}></span></li>
+              /><span class="feedback" data-result-for={index}></span><button type="button" class="erase" hidden aria-label={`Erase answer ${index + 1}`}>🧽</button></li>
           );
         })
       }

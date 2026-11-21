@@ -305,6 +305,26 @@ li.ok.pop .feedback::after {
 }
 li.ok .feedback::before { content: "✓"; color: var(--ok); }
 li.no .feedback::before { content: "!"; color: var(--miss); }
+li.no:has(.erase:not([hidden])) .feedback::before { content: none; }
+
+button.erase {
+  grid-column: 6;
+  grid-row: 1;
+  justify-self: start;
+  margin-left: calc(var(--answer) + 0.2rem);
+  width: 2.15rem;
+  height: 2.15rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+}
+button.erase[hidden] { display: none; }
+button.erase:hover { transform: scale(1.12); }
+button.erase:active { transform: scale(0.92); }
 
 .actions { margin: 1rem 0 0; }
 
