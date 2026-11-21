@@ -6,7 +6,6 @@ import {
   getNextWorksheet,
   getWorksheet,
   gradePath,
-  problemInputType,
   skillPath,
   topicPath,
   grades,
@@ -40,6 +39,42 @@ if (!grade || !topic || !skill || !worksheet) {
 }
 
 const next = getNextWorksheet(gradeId!, topicId!, skillId!, worksheetId!);
+
+type Token = { kind: "n" | "op" | "eq" | "t"; text: string };
+
+function promptTokens(text: string): Token[] {
+  return text
+    .split(/(\d+(?:\.\d+)?|[+\-−×÷*/=])/)
+    .filter((part) => part !== "")
+    .map((part) => {
+      if (/^\d/.test(part)) return { kind: "n", text: part };
+      if (part === "=") return { kind: "eq", text: part };
+      if (/^[+\-−×÷*/]$/.test(part)) return { kind: "op", text: part };
+      return { kind: "t", text: part };
+    });
+}
+
+function opClass(text: string): string {
+  if (text === "+") return "op add";
+  if (text === "-" || text === "−") return "op sub";
+  if (text === "×" || text === "*") return "op mul";
+  if (text === "÷" || text === "/") return "op div";
+  return "op";
+}
+
+function equationColumns(tokens: Token[]): Token[] | null {
+  const parts = tokens.filter((token) => token.kind !== "t" || token.text.trim() !== "");
+  if (
+    parts.length === 4 &&
+    parts[0].kind === "n" &&
+    parts[1].kind === "op" &&
+    parts[2].kind === "n" &&
+    parts[3].kind === "eq"
+  ) {
+    return parts;
+  }
+  return null;
+}
 ---
 
 <Base title={`${skill.name} — ${worksheet.name}`}>
@@ -52,32 +87,60 @@ const next = getNextWorksheet(gradeId!, topicId!, skillId!, worksheetId!);
       { label: worksheet.name },
     ]}
   />
-  <h1>{worksheet.name}</h1>
   <form id="worksheet-form">
+    <div class="sheet">
+    <header class="sheet-head">
+      <div class="sheet-top">
+        <p class="topic-pill">{grade.name} · {topic.name}</p>
+        <button type="button" id="pad-toggle" class="pad-toggle" aria-pressed="false" aria-label="Show keypad">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <rect x="3" y="3" width="5" height="5" rx="1.2"></rect>
+            <rect x="10" y="3" width="5" height="5" rx="1.2"></rect>
+            <rect x="17" y="3" width="4" height="5" rx="1.2"></rect>
+            <rect x="3" y="10" width="5" height="5" rx="1.2"></rect>
+            <rect x="10" y="10" width="5" height="5" rx="1.2"></rect>
+            <rect x="17" y="10" width="4" height="5" rx="1.2"></rect>
+            <rect x="3" y="17" width="18" height="4" rx="1.2"></rect>
+          </svg>
+        </button>
+      </div>
+      <div class="sheet-title">
+        <h1>{worksheet.name}</h1>
+        <p id="score" class="score"><span id="score-count">0 / {worksheet.problems.length}</span> <span class="star" aria-hidden="true">★</span></p>
+      </div>
+      <div id="score-bar" class="bar" role="progressbar" aria-valuemin="0" aria-valuemax={worksheet.problems.length} aria-valuenow="0" aria-label="0 of {worksheet.problems.length}"><span></span></div>
+    </header>
     <ol class="worksheet">
       {
         worksheet.problems.map((problem, index) => {
-          const inputType = problemInputType(problem);
+          const tokens = promptTokens(formatProblem(problem, worksheet.op));
+          const columns = equationColumns(tokens);
           return (
-            <li>
-              <label>
-                {formatProblem(problem, worksheet.op)}
-                <input
-                  name={`problem-${index}`}
-                  type={inputType}
-                  inputmode={inputType === "number" ? "numeric" : "text"}
-                  required
-                  autocomplete="off"
-                />
-              </label>
-              <span data-result-for={index}></span>
-            </li>
+            <li
+              ><span class:list={["expr", { cols: columns }]}
+                >{(columns ?? tokens).map((token) =>
+                  token.kind === "t" ? (
+                    token.text
+                  ) : (
+                    <span class={token.kind === "op" ? opClass(token.text) : token.kind}>{token.text}</span>
+                  ),
+                )}</span
+              ><input
+                name={`problem-${index}`}
+                type="text"
+                inputmode="none"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                aria-label={`Answer for problem ${index + 1}`}
+              /><span class="feedback" data-result-for={index}></span></li>
           );
         })
       }
     </ol>
+    </div>
     <p class="actions">
-      <button type="submit">Check solutions</button>
+      <button type="submit">Check Solutions</button>
     </p>
     <p id="summary"></p>
   </form>

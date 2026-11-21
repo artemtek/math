@@ -33,11 +33,12 @@ if (!grade || !topic || !skill) {
     ]}
   />
   <h1>{skill.name}</h1>
+  <div id="progress"></div>
   <ul>
     {
       skill.worksheets.map((worksheet) => (
         <li>
-          <a href={worksheetPath(grade.id, topic.id, skill.id, worksheet.id)}>
+          <a class="ws" href={worksheetPath(grade.id, topic.id, skill.id, worksheet.id)}>
             {worksheet.name}
           </a>
         </li>
