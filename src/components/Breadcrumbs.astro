@@ -9,6 +9,7 @@ interface Props {
 }
 
 const { crumbs } = Astro.props;
+const icons = ["🏠", "🎒", "📚", "✏️", "📝"];
 ---
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -17,9 +18,13 @@ const { crumbs } = Astro.props;
       <>
         {i > 0 ? " › " : ""}
         {crumb.href ? (
-          <a href={crumb.href}>{crumb.label}</a>
+          <a href={crumb.href}>
+            <span class="crumb-icon" aria-hidden="true">{icons[i] ?? "📌"}</span> {crumb.label}
+          </a>
         ) : (
-          <span aria-current="page">{crumb.label}</span>
+          <span aria-current="page">
+            <span class="crumb-icon" aria-hidden="true">{icons[i] ?? "📌"}</span> {crumb.label}
+          </span>
         )}
       </>
     ))

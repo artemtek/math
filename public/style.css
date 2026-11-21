@@ -73,6 +73,7 @@ a { color: var(--orange-deep); font-weight: var(--weight-strong); }
 
 nav.breadcrumb { font-size: var(--text-body); margin-bottom: 0.85rem; color: var(--muted); }
 nav.breadcrumb a { color: var(--muted); font-weight: var(--weight-ui); text-decoration: none; }
+nav.breadcrumb .crumb-icon { font-size: 1.05em; }
 
 .topic-pill {
   display: inline-block;
