@@ -257,7 +257,44 @@ input:focus { outline: 0; border-color: var(--orange); box-shadow: 0 0 0 3px var
 li.ok input { border-color: var(--ok); background: var(--ok-bg); box-shadow: none; }
 li.no input { border-color: var(--miss); background: var(--miss-bg); box-shadow: none; }
 
+@keyframes yes-glow {
+  0% { box-shadow: 0 0 0 0 #16a34a8c; }
+  100% { box-shadow: 0 0 0 12px #16a34a00; }
+}
+
+@keyframes yes-pop {
+  0% { transform: scale(0.2) rotate(-18deg); opacity: 0; }
+  55% { transform: scale(1.45) rotate(10deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+@keyframes yes-spark {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.4); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translate(0.55rem, -0.85rem) scale(1.1); }
+}
+
+li.ok.pop input { animation: yes-glow 0.5s ease-out; }
+li.ok.pop .feedback::before {
+  display: inline-block;
+  animation: yes-pop 0.42s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+li.ok.pop .feedback::after {
+  content: "★";
+  position: absolute;
+  color: var(--orange);
+  font-size: 0.85rem;
+  animation: yes-spark 0.55s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  li.ok.pop input,
+  li.ok.pop .feedback::before,
+  li.ok.pop .feedback::after { animation: none; }
+}
+
 .feedback {
+  position: relative;
   grid-column: 6;
   grid-row: 1;
   justify-self: start;
