@@ -1,15 +1,32 @@
 ---
 import Base from "../layouts/Base.astro";
-import { gradePath, grades } from "../lib/worksheets";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { gradePath, grades, worksheetPath } from "../lib/worksheets";
 ---
 
 <Base title="Math Worksheets">
+  <Breadcrumbs crumbs={[{ label: "Home" }]} />
   <h1>Math Worksheets</h1>
+  <div id="home-progress"></div>
   <ul>
     {
       grades.map((grade) => (
         <li>
-          <a href={gradePath(grade.id)}>{grade.name}</a>
+          <a
+            href={gradePath(grade.id)}
+            data-ws={grade.topics
+              .flatMap((topic) =>
+                topic.skills.flatMap((skill) =>
+                  skill.worksheets.map(
+                    (worksheet) =>
+                      `${worksheetPath(grade.id, topic.id, skill.id, worksheet.id)}*${worksheet.problems.length}`,
+                  ),
+                ),
+              )
+              .join(" ")}
+          >
+            {grade.name}
+          </a>
         </li>
       ))
     }

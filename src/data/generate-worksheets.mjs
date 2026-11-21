@@ -29,11 +29,21 @@ function skillFileName(gradeId, topicId, skillId) {
 }
 
 fs.mkdirSync(skillsDir, { recursive: true });
-for (const name of fs.readdirSync(skillsDir)) {
-  if (name.endsWith(".json")) fs.unlinkSync(path.join(skillsDir, name));
+
+function writeIfChanged(file, text) {
+  const next = text.endsWith("\n") ? text : text + "\n";
+  try {
+    if (fs.readFileSync(file, "utf8") === next) return false;
+  } catch {
+    // missing file
+  }
+  fs.writeFileSync(file, next);
+  return true;
 }
 
 const catalog = { grades: [] };
+const written = new Set();
+let changed = 0;
 
 for (const grade of curriculum.grades) {
   const catalogGrade = { id: grade.id, name: grade.name, topics: [] };
@@ -55,22 +65,28 @@ for (const grade of curriculum.grades) {
         };
       });
 
-      fs.writeFileSync(
-        path.join(skillsDir, file),
-        JSON.stringify(
-          {
-            gradeId: grade.id,
-            topicId: topic.id,
-            skillId: skill.id,
-            skillName: skill.name,
-            topicName: topic.name,
-            gradeName: grade.name,
-            worksheets,
-          },
-          null,
-          2,
-        ) + "\n",
-      );
+      const skillPath = path.join(skillsDir, file);
+      if (
+        writeIfChanged(
+          skillPath,
+          JSON.stringify(
+            {
+              gradeId: grade.id,
+              topicId: topic.id,
+              skillId: skill.id,
+              skillName: skill.name,
+              topicName: topic.name,
+              gradeName: grade.name,
+              worksheets,
+            },
+            null,
+            2,
+          ),
+        )
+      ) {
+        changed += 1;
+      }
+      written.add(file);
 
       catalogTopic.skills.push({ id: skill.id, name: skill.name, op: skill.op, file });
     });
@@ -81,11 +97,12 @@ for (const grade of curriculum.grades) {
   catalog.grades.push(catalogGrade);
 }
 
-fs.writeFileSync(path.join(here, "catalog.json"), JSON.stringify(catalog, null, 2) + "\n");
-fs.writeFileSync(
-  path.join(here, "curriculum.json"),
-  JSON.stringify({ grades: curriculum.grades }, null, 2) + "\n",
-);
-console.log(
-  `Wrote curriculum.json, catalog, and ${catalog.grades.reduce((n, g) => n + g.topics.reduce((m, t) => m + t.skills.length, 0), 0)} skills to ${skillsDir}`,
-);
+for (const name of fs.readdirSync(skillsDir)) {
+  if (name.endsWith(".json") && !written.has(name)) fs.unlinkSync(path.join(skillsDir, name));
+}
+
+if (writeIfChanged(path.join(here, "catalog.json"), JSON.stringify(catalog, null, 2))) changed += 1;
+if (writeIfChanged(path.join(here, "curriculum.json"), JSON.stringify({ grades: curriculum.grades }, null, 2))) changed += 1;
+
+const skillCount = catalog.grades.reduce((n, g) => n + g.topics.reduce((m, t) => m + t.skills.length, 0), 0);
+console.log(changed ? `Updated ${changed} worksheet file(s) (${skillCount} skills)` : `Worksheet JSON unchanged (${skillCount} skills)`);

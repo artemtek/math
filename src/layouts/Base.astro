@@ -1,15 +1,21 @@
 ---
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
 interface Props {
   title: string;
 }
 
 const { title } = Astro.props;
+const publicDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../public");
+const asset = (name: string) => `/${name}?v=${Math.round(fs.statSync(path.join(publicDir, name)).mtimeMs)}`;
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,10 +24,10 @@ const { title } = Astro.props;
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href={asset("style.css")} />
   </head>
   <body>
     <slot />
-    <script src="/app.js" defer></script>
+    <script src={asset("app.js")} defer></script>
   </body>
 </html>

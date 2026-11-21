@@ -9,24 +9,43 @@ interface Props {
 }
 
 const { crumbs } = Astro.props;
+const trail = crumbs[0]?.label === "Home" ? crumbs : [{ href: "/", label: "Home" }, ...crumbs];
 const icons = ["🏠", "🎒", "📚", "✏️", "📝"];
+const [home, ...rest] = trail;
 ---
 
 <nav class="breadcrumb" aria-label="Breadcrumb">
+  <span class="crumb-home">
+    {
+      home.href ? (
+        <a href={home.href}>
+          <span class="crumb-icon" aria-hidden="true">{icons[0]}</span> {home.label}
+        </a>
+      ) : (
+        <span aria-current="page">
+          <span class="crumb-icon" aria-hidden="true">{icons[0]}</span> {home.label}
+        </span>
+      )
+    }
+  </span>
   {
-    crumbs.map((crumb, i) => (
-      <>
-        {i > 0 ? " › " : ""}
-        {crumb.href ? (
-          <a href={crumb.href}>
-            <span class="crumb-icon" aria-hidden="true">{icons[i] ?? "📌"}</span> {crumb.label}
-          </a>
-        ) : (
-          <span aria-current="page">
-            <span class="crumb-icon" aria-hidden="true">{icons[i] ?? "📌"}</span> {crumb.label}
-          </span>
-        )}
-      </>
-    ))
+    rest.length > 0 && (
+      <span class="crumb-rest">
+        {rest.map((crumb, i) => (
+          <>
+            <span class="crumb-sep" aria-hidden="true"> › </span>
+            {crumb.href ? (
+              <a href={crumb.href}>
+                <span class="crumb-icon" aria-hidden="true">{icons[i + 1] ?? "📌"}</span> {crumb.label}
+              </a>
+            ) : (
+              <span aria-current="page">
+                <span class="crumb-icon" aria-hidden="true">{icons[i + 1] ?? "📌"}</span> {crumb.label}
+              </span>
+            )}
+          </>
+        ))}
+      </span>
+    )
   }
 </nav>

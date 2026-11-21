@@ -10,5 +10,10 @@ export default defineConfig({
 	server: {
 		host: true,
 		port: 8080,
+		watch: {
+			// Generated tasks stay as they were when the server started.
+			// Editing app code must not reload or rewrite them mid-test.
+			ignored: ["**/src/data/skills/**", "**/src/data/catalog.json", "**/src/data/curriculum.json"],
+		},
 	},
 });

@@ -30,7 +30,10 @@ if (!grade) {
               <a
                 href={skillPath(grade.id, topic.id, skill.id)}
                 data-ws={skill.worksheets
-                  .map((worksheet) => worksheetPath(grade.id, topic.id, skill.id, worksheet.id))
+                  .map(
+                    (worksheet) =>
+                      `${worksheetPath(grade.id, topic.id, skill.id, worksheet.id)}*${worksheet.problems.length}`,
+                  )
                   .join(" ")}
               >
                 {skill.name}
