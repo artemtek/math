@@ -65,8 +65,60 @@ body {
   color: var(--ink);
   background: var(--paper);
   margin: 0 auto;
-  padding: 1.25rem 1rem 2rem;
+  padding: 3.1rem 1rem 2rem;
   max-width: var(--page);
+}
+
+#coin-bank {
+  position: fixed;
+  z-index: 20;
+  top: 0.55rem;
+  right: max(0.75rem, calc((100vw - var(--page)) / 2));
+  margin: 0;
+  padding: 0.18rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  font-size: 1.05rem;
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+#coin-bank.bump { animation: bank-pop 0.35s ease; }
+
+@keyframes bank-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+.fly-coin,
+.fly-duck {
+  position: fixed;
+  z-index: 30;
+  font-size: 1.55rem;
+  line-height: 1;
+  pointer-events: none;
+  translate: -50% -50%;
+  transition: left 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), top 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.fly-duck { scale: -1 1; }
+
+.fly-coin { animation: coin-pop 0.35s ease; }
+
+@keyframes coin-pop {
+  0% { scale: 0.2; }
+  60% { scale: 1.35; }
+  100% { scale: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fly-coin,
+  .fly-duck,
+  #coin-bank.bump { animation: none; transition: none; }
 }
 
 a { color: var(--orange-deep); font-weight: var(--weight-strong); }
