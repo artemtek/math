@@ -240,24 +240,29 @@
       "op": "geo",
       "problems": [
         {
-          "t": "conv",
-          "d": "1 m = ___ cm",
-          "ans": 100
-        },
-        {
-          "t": "conv",
-          "d": "1 gal = ___ qt",
-          "ans": 4
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=2, h=3",
+          "ans": 30
         },
         {
           "t": "geo",
-          "d": "V = l × w × h, l=4, w=9, h=8",
-          "ans": 288
+          "d": "V = l × w × h, l=4, w=6, h=8",
+          "ans": 192
         },
         {
           "t": "geo",
-          "d": "V = l × w × h, l=7, w=8, h=6",
+          "d": "V = l × w × h, l=9, w=4, h=9",
+          "ans": 324
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=6, h=7",
           "ans": 336
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=6, h=9",
+          "ans": 432
         },
         {
           "t": "geo",
@@ -266,28 +271,308 @@
         },
         {
           "t": "geo",
-          "d": "V = l × w × h, l=6, w=2, h=7",
-          "ans": 84
+          "d": "V = l × w × h, l=9, w=6, h=2",
+          "ans": 108
         },
         {
           "t": "geo",
-          "d": "V = l × w × h, l=9, w=3, h=8",
-          "ans": 216
+          "d": "V = l × w × h, l=7, w=9, h=9",
+          "ans": 567
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=3, w=8, h=7",
+          "ans": 168
         },
         {
           "t": "geo",
           "d": "V = l × w × h, l=2, w=2, h=3",
           "ans": 12
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Worksheet 6",
+      "op": "geo",
+      "problems": [
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=6, w=7, h=3",
+          "ans": 126
         },
         {
           "t": "geo",
-          "d": "V = l × w × h, l=7, w=3, h=3",
-          "ans": 63
+          "d": "V = l × w × h, l=3, w=6, h=5",
+          "ans": 90
         },
         {
           "t": "geo",
-          "d": "V = l × w × h, l=5, w=4, h=3",
+          "d": "V = l × w × h, l=4, w=3, h=5",
           "ans": 60
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=7, w=7, h=3",
+          "ans": 147
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=3, w=3, h=2",
+          "ans": 18
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=9, w=5, h=2",
+          "ans": 90
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=6, w=8, h=2",
+          "ans": 96
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=6, w=5, h=6",
+          "ans": 180
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=9, h=6",
+          "ans": 432
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=3, h=8",
+          "ans": 120
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Worksheet 7",
+      "op": "geo",
+      "problems": [
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=8, h=2",
+          "ans": 80
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=8, h=5",
+          "ans": 200
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=9, h=6",
+          "ans": 270
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=4, w=7, h=9",
+          "ans": 252
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=3, h=5",
+          "ans": 120
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=9, h=2",
+          "ans": 90
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=3, h=2",
+          "ans": 48
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=7, w=8, h=8",
+          "ans": 448
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=6, w=7, h=4",
+          "ans": 168
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=2, w=9, h=7",
+          "ans": 126
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Worksheet 8",
+      "op": "geo",
+      "problems": [
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=3, w=8, h=2",
+          "ans": 48
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=2, w=8, h=4",
+          "ans": 64
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=6, w=8, h=3",
+          "ans": 144
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=7, h=5",
+          "ans": 175
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=3, h=5",
+          "ans": 120
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=6, h=3",
+          "ans": 144
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=9, h=8",
+          "ans": 360
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=9, w=9, h=2",
+          "ans": 162
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=4, w=2, h=9",
+          "ans": 72
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=9, w=5, h=5",
+          "ans": 225
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Worksheet 9",
+      "op": "geo",
+      "problems": [
+        {
+          "t": "conv",
+          "d": "1 m = ___ cm",
+          "ans": 100
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=2, w=6, h=7",
+          "ans": 84
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=6, w=6, h=5",
+          "ans": 180
+        },
+        {
+          "t": "conv",
+          "d": "1 ft = ___ in",
+          "ans": 12
+        },
+        {
+          "t": "conv",
+          "d": "1 gal = ___ qt",
+          "ans": 4
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=4, h=9",
+          "ans": 288
+        },
+        {
+          "t": "conv",
+          "d": "1 lb = ___ oz",
+          "ans": 16
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=9, h=2",
+          "ans": 144
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=4, w=8, h=4",
+          "ans": 128
+        },
+        {
+          "t": "conv",
+          "d": "1 km = ___ m",
+          "ans": 1000
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Worksheet 10",
+      "op": "geo",
+      "problems": [
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=5, w=3, h=9",
+          "ans": 135
+        },
+        {
+          "t": "conv",
+          "d": "1 yd = ___ ft",
+          "ans": 3
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=3, w=3, h=2",
+          "ans": 18
+        },
+        {
+          "t": "conv",
+          "d": "1 lb = ___ oz",
+          "ans": 16
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=9, w=7, h=3",
+          "ans": 189
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=8, w=3, h=2",
+          "ans": 48
+        },
+        {
+          "t": "geo",
+          "d": "V = l × w × h, l=3, w=2, h=2",
+          "ans": 12
+        },
+        {
+          "t": "conv",
+          "d": "1 L = ___ mL",
+          "ans": 1000
+        },
+        {
+          "t": "conv",
+          "d": "1 ft = ___ in",
+          "ans": 12
+        },
+        {
+          "t": "conv",
+          "d": "1 gal = ___ qt",
+          "ans": 4
         }
       ]
     }

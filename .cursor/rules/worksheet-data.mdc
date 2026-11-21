@@ -6,7 +6,7 @@ alwaysApply: false
 
 # Worksheet data
 
-Hierarchy: **Grade → Topic → Skill → Worksheet** (5 worksheets per skill, 10 problems each).
+Hierarchy: **Grade → Topic → Skill → Worksheet** (10 worksheets per skill, 10 problems each).
 
 ## Files
 
@@ -41,7 +41,7 @@ Skill file shape:
 
 ## Worksheet progression (per skill)
 
-1–2: focus (target addend/subtrahend second). 3–4: commutative mix. 5: mix with prior skills in the topic. Review skills use mixed problems on all five sheets.
+1–4: focus (target addend/subtrahend second). 5–8: commutative mix. 9–10: mix with prior skills in the topic. Review skills use mixed problems on all ten sheets.
 
 ## App wiring
 

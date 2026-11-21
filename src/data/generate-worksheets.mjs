@@ -45,7 +45,7 @@ for (const grade of curriculum.grades) {
       const file = skillFileName(grade.id, topic.id, skill.id);
       const rand = mulberry32(hashSeed(grade.id, topic.id, skill.id));
 
-      const worksheets = Array.from({ length: 5 }, (_, i) => {
+      const worksheets = Array.from({ length: 10 }, (_, i) => {
         const worksheetNum = i + 1;
         return {
           id: String(worksheetNum),

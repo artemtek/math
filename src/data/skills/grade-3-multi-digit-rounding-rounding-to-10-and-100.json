@@ -290,6 +290,291 @@
           "ans": 800
         }
       ]
+    },
+    {
+      "id": "6",
+      "name": "Worksheet 6",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 953 to the nearest 100",
+          "ans": 1000
+        },
+        {
+          "t": "rnd",
+          "d": "Round 290 to the nearest 100",
+          "ans": 300
+        },
+        {
+          "t": "rnd",
+          "d": "Round 346 to the nearest 100",
+          "ans": 300
+        },
+        {
+          "t": "rnd",
+          "d": "Round 450 to the nearest 100",
+          "ans": 500
+        },
+        {
+          "t": "rnd",
+          "d": "Round 183 to the nearest 10",
+          "ans": 180
+        },
+        {
+          "t": "rnd",
+          "d": "Round 267 to the nearest 100",
+          "ans": 300
+        },
+        {
+          "t": "rnd",
+          "d": "Round 134 to the nearest 100",
+          "ans": 100
+        },
+        {
+          "t": "rnd",
+          "d": "Round 512 to the nearest 100",
+          "ans": 500
+        },
+        {
+          "t": "rnd",
+          "d": "Round 508 to the nearest 100",
+          "ans": 500
+        },
+        {
+          "t": "rnd",
+          "d": "Round 908 to the nearest 100",
+          "ans": 900
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Worksheet 7",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 997 to the nearest 10",
+          "ans": 1000
+        },
+        {
+          "t": "rnd",
+          "d": "Round 578 to the nearest 100",
+          "ans": 600
+        },
+        {
+          "t": "rnd",
+          "d": "Round 156 to the nearest 10",
+          "ans": 160
+        },
+        {
+          "t": "rnd",
+          "d": "Round 725 to the nearest 10",
+          "ans": 730
+        },
+        {
+          "t": "rnd",
+          "d": "Round 480 to the nearest 100",
+          "ans": 500
+        },
+        {
+          "t": "rnd",
+          "d": "Round 316 to the nearest 10",
+          "ans": 320
+        },
+        {
+          "t": "rnd",
+          "d": "Round 115 to the nearest 10",
+          "ans": 120
+        },
+        {
+          "t": "rnd",
+          "d": "Round 793 to the nearest 100",
+          "ans": 800
+        },
+        {
+          "t": "rnd",
+          "d": "Round 190 to the nearest 10",
+          "ans": 190
+        },
+        {
+          "t": "rnd",
+          "d": "Round 609 to the nearest 10",
+          "ans": 610
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Worksheet 8",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 263 to the nearest 10",
+          "ans": 260
+        },
+        {
+          "t": "rnd",
+          "d": "Round 830 to the nearest 100",
+          "ans": 800
+        },
+        {
+          "t": "rnd",
+          "d": "Round 555 to the nearest 10",
+          "ans": 560
+        },
+        {
+          "t": "rnd",
+          "d": "Round 151 to the nearest 10",
+          "ans": 150
+        },
+        {
+          "t": "rnd",
+          "d": "Round 377 to the nearest 100",
+          "ans": 400
+        },
+        {
+          "t": "rnd",
+          "d": "Round 276 to the nearest 100",
+          "ans": 300
+        },
+        {
+          "t": "rnd",
+          "d": "Round 134 to the nearest 10",
+          "ans": 130
+        },
+        {
+          "t": "rnd",
+          "d": "Round 764 to the nearest 100",
+          "ans": 800
+        },
+        {
+          "t": "rnd",
+          "d": "Round 885 to the nearest 10",
+          "ans": 890
+        },
+        {
+          "t": "rnd",
+          "d": "Round 861 to the nearest 10",
+          "ans": 860
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Worksheet 9",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 828 to the nearest 10",
+          "ans": 830
+        },
+        {
+          "t": "rnd",
+          "d": "Round 341 to the nearest 10",
+          "ans": 340
+        },
+        {
+          "t": "rnd",
+          "d": "Round 278 to the nearest 100",
+          "ans": 300
+        },
+        {
+          "t": "rnd",
+          "d": "Round 392 to the nearest 10",
+          "ans": 390
+        },
+        {
+          "t": "rnd",
+          "d": "Round 611 to the nearest 100",
+          "ans": 600
+        },
+        {
+          "t": "rnd",
+          "d": "Round 626 to the nearest 100",
+          "ans": 600
+        },
+        {
+          "t": "rnd",
+          "d": "Round 725 to the nearest 10",
+          "ans": 730
+        },
+        {
+          "t": "rnd",
+          "d": "Round 996 to the nearest 100",
+          "ans": 1000
+        },
+        {
+          "t": "rnd",
+          "d": "Round 959 to the nearest 10",
+          "ans": 960
+        },
+        {
+          "t": "rnd",
+          "d": "Round 753 to the nearest 100",
+          "ans": 800
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Worksheet 10",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 621 to the nearest 10",
+          "ans": 620
+        },
+        {
+          "t": "rnd",
+          "d": "Round 240 to the nearest 100",
+          "ans": 200
+        },
+        {
+          "t": "rnd",
+          "d": "Round 816 to the nearest 10",
+          "ans": 820
+        },
+        {
+          "t": "rnd",
+          "d": "Round 647 to the nearest 10",
+          "ans": 650
+        },
+        {
+          "t": "rnd",
+          "d": "Round 217 to the nearest 10",
+          "ans": 220
+        },
+        {
+          "t": "rnd",
+          "d": "Round 903 to the nearest 10",
+          "ans": 900
+        },
+        {
+          "t": "rnd",
+          "d": "Round 411 to the nearest 100",
+          "ans": 400
+        },
+        {
+          "t": "rnd",
+          "d": "Round 298 to the nearest 100",
+          "ans": 300
+        },
+        {
+          "t": "rnd",
+          "d": "Round 112 to the nearest 10",
+          "ans": 110
+        },
+        {
+          "t": "rnd",
+          "d": "Round 836 to the nearest 100",
+          "ans": 800
+        }
+      ]
     }
   ]
 }

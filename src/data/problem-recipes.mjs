@@ -66,8 +66,8 @@ export function uniqueProblems(rand, count, makeOne, guardMax = 1200) {
 
 export function wsArchetype(worksheetIndex, isReviewSkill) {
   if (isReviewSkill) return "review";
-  if (worksheetIndex <= 2) return "focus";
-  if (worksheetIndex <= 4) return "mixed";
+  if (worksheetIndex <= 4) return "focus";
+  if (worksheetIndex <= 8) return "mixed";
   return "skill-review";
 }
 

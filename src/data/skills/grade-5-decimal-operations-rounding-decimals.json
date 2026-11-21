@@ -290,6 +290,291 @@
           "ans": 9
         }
       ]
+    },
+    {
+      "id": "6",
+      "name": "Worksheet 6",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 9.58 to the nearest whole number",
+          "ans": 10
+        },
+        {
+          "t": "rnd",
+          "d": "Round 5.31 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 1.43 to the nearest whole number",
+          "ans": 1
+        },
+        {
+          "t": "rnd",
+          "d": "Round 2.32 to the nearest whole number",
+          "ans": 2
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.83 to the nearest whole number",
+          "ans": 8
+        },
+        {
+          "t": "rnd",
+          "d": "Round 6.61 to the nearest whole number",
+          "ans": 7
+        },
+        {
+          "t": "rnd",
+          "d": "Round 2.01 to the nearest whole number",
+          "ans": 2
+        },
+        {
+          "t": "rnd",
+          "d": "Round 2.10 to the nearest whole number",
+          "ans": 2
+        },
+        {
+          "t": "rnd",
+          "d": "Round 5.94 to the nearest whole number",
+          "ans": 6
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.02 to the nearest whole number",
+          "ans": 7
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Worksheet 7",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 4.20 to the nearest whole number",
+          "ans": 4
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.76 to the nearest whole number",
+          "ans": 8
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.02 to the nearest whole number",
+          "ans": 7
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.26 to the nearest whole number",
+          "ans": 3
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.58 to the nearest whole number",
+          "ans": 8
+        },
+        {
+          "t": "rnd",
+          "d": "Round 2.83 to the nearest whole number",
+          "ans": 3
+        },
+        {
+          "t": "rnd",
+          "d": "Round 8.55 to the nearest whole number",
+          "ans": 9
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.96 to the nearest whole number",
+          "ans": 4
+        },
+        {
+          "t": "rnd",
+          "d": "Round 4.51 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 9.18 to the nearest whole number",
+          "ans": 9
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Worksheet 8",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 5.20 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 1.15 to the nearest whole number",
+          "ans": 1
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.84 to the nearest whole number",
+          "ans": 4
+        },
+        {
+          "t": "rnd",
+          "d": "Round 6.23 to the nearest whole number",
+          "ans": 6
+        },
+        {
+          "t": "rnd",
+          "d": "Round 6.01 to the nearest whole number",
+          "ans": 6
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.08 to the nearest whole number",
+          "ans": 7
+        },
+        {
+          "t": "rnd",
+          "d": "Round 8.78 to the nearest whole number",
+          "ans": 9
+        },
+        {
+          "t": "rnd",
+          "d": "Round 6.07 to the nearest whole number",
+          "ans": 6
+        },
+        {
+          "t": "rnd",
+          "d": "Round 4.80 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 4.88 to the nearest whole number",
+          "ans": 5
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Worksheet 9",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 7.24 to the nearest whole number",
+          "ans": 7
+        },
+        {
+          "t": "rnd",
+          "d": "Round 5.71 to the nearest whole number",
+          "ans": 6
+        },
+        {
+          "t": "rnd",
+          "d": "Round 1.95 to the nearest whole number",
+          "ans": 2
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.69 to the nearest whole number",
+          "ans": 4
+        },
+        {
+          "t": "rnd",
+          "d": "Round 9.07 to the nearest whole number",
+          "ans": 9
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.48 to the nearest whole number",
+          "ans": 3
+        },
+        {
+          "t": "rnd",
+          "d": "Round 6.77 to the nearest whole number",
+          "ans": 7
+        },
+        {
+          "t": "rnd",
+          "d": "Round 9.36 to the nearest whole number",
+          "ans": 9
+        },
+        {
+          "t": "rnd",
+          "d": "Round 5.22 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.53 to the nearest whole number",
+          "ans": 8
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Worksheet 10",
+      "op": "rnd",
+      "problems": [
+        {
+          "t": "rnd",
+          "d": "Round 8.11 to the nearest whole number",
+          "ans": 8
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.53 to the nearest whole number",
+          "ans": 4
+        },
+        {
+          "t": "rnd",
+          "d": "Round 4.77 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 7.32 to the nearest whole number",
+          "ans": 7
+        },
+        {
+          "t": "rnd",
+          "d": "Round 4.66 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 5.02 to the nearest whole number",
+          "ans": 5
+        },
+        {
+          "t": "rnd",
+          "d": "Round 3.90 to the nearest whole number",
+          "ans": 4
+        },
+        {
+          "t": "rnd",
+          "d": "Round 1.13 to the nearest whole number",
+          "ans": 1
+        },
+        {
+          "t": "rnd",
+          "d": "Round 8.36 to the nearest whole number",
+          "ans": 8
+        },
+        {
+          "t": "rnd",
+          "d": "Round 1.60 to the nearest whole number",
+          "ans": 2
+        }
+      ]
     }
   ]
 }

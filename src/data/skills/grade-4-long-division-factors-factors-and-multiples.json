@@ -241,38 +241,65 @@
       "problems": [
         {
           "t": "num",
-          "d": "Factor of 36: ___",
-          "ans": 3
-        },
-        {
-          "t": "b",
-          "o": "/",
-          "a": 420,
-          "b": 5,
-          "ans": 84
-        },
-        {
-          "t": "b",
-          "o": "/",
-          "a": 224,
-          "b": 7,
-          "ans": 32
-        },
-        {
-          "t": "num",
-          "d": "Multiple of 5: ___",
+          "d": "Multiple of 4: ___",
           "ans": 20
         },
         {
           "t": "num",
-          "d": "Factor of 60: ___",
-          "ans": 6
+          "d": "Factor of 14: ___",
+          "ans": 7
         },
         {
-          "t": "dr",
-          "d": "95 ÷ 9",
-          "ans": "10 R 5",
-          "k": "dr:95:9"
+          "t": "num",
+          "d": "Factor of 52: ___",
+          "ans": 4
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 10: ___",
+          "ans": 30
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 12: ___",
+          "ans": 36
+        },
+        {
+          "t": "num",
+          "d": "Factor of 44: ___",
+          "ans": 2
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 7: ___",
+          "ans": 21
+        },
+        {
+          "t": "num",
+          "d": "Factor of 36: ___",
+          "ans": 2
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 11: ___",
+          "ans": 66
+        },
+        {
+          "t": "num",
+          "d": "Factor of 30: ___",
+          "ans": 2
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Worksheet 6",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "Factor of 60: ___",
+          "ans": 10
         },
         {
           "t": "num",
@@ -280,22 +307,292 @@
           "ans": 2
         },
         {
-          "t": "dr",
-          "d": "31 ÷ 8",
-          "ans": "3 R 7",
-          "k": "dr:31:8"
+          "t": "num",
+          "d": "Factor of 21: ___",
+          "ans": 7
         },
         {
-          "t": "b",
-          "o": "/",
-          "a": 855,
-          "b": 9,
-          "ans": 95
+          "t": "num",
+          "d": "Factor of 56: ___",
+          "ans": 7
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 12: ___",
+          "ans": 96
+        },
+        {
+          "t": "num",
+          "d": "Factor of 55: ___",
+          "ans": 5
+        },
+        {
+          "t": "num",
+          "d": "Factor of 39: ___",
+          "ans": 3
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 8: ___",
+          "ans": 48
         },
         {
           "t": "num",
           "d": "Multiple of 7: ___",
           "ans": 49
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 5: ___",
+          "ans": 35
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Worksheet 7",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "Multiple of 3: ___",
+          "ans": 24
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 4: ___",
+          "ans": 28
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 6: ___",
+          "ans": 48
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 9: ___",
+          "ans": 72
+        },
+        {
+          "t": "num",
+          "d": "Factor of 34: ___",
+          "ans": 17
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 12: ___",
+          "ans": 72
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 11: ___",
+          "ans": 55
+        },
+        {
+          "t": "num",
+          "d": "Factor of 46: ___",
+          "ans": 23
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 8: ___",
+          "ans": 48
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 5: ___",
+          "ans": 35
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Worksheet 8",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "Factor of 16: ___",
+          "ans": 4
+        },
+        {
+          "t": "num",
+          "d": "Factor of 18: ___",
+          "ans": 2
+        },
+        {
+          "t": "num",
+          "d": "Factor of 25: ___",
+          "ans": 5
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 10: ___",
+          "ans": 20
+        },
+        {
+          "t": "num",
+          "d": "Factor of 28: ___",
+          "ans": 4
+        },
+        {
+          "t": "num",
+          "d": "Factor of 57: ___",
+          "ans": 19
+        },
+        {
+          "t": "num",
+          "d": "Factor of 38: ___",
+          "ans": 19
+        },
+        {
+          "t": "num",
+          "d": "Factor of 14: ___",
+          "ans": 2
+        },
+        {
+          "t": "num",
+          "d": "Factor of 44: ___",
+          "ans": 2
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 12: ___",
+          "ans": 48
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Worksheet 9",
+      "op": "num",
+      "problems": [
+        {
+          "t": "dr",
+          "d": "62 ÷ 7",
+          "ans": "8 R 6",
+          "k": "dr:62:7"
+        },
+        {
+          "t": "dr",
+          "d": "39 ÷ 4",
+          "ans": "9 R 3",
+          "k": "dr:39:4"
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 129,
+          "b": 3,
+          "ans": 43
+        },
+        {
+          "t": "num",
+          "d": "Factor of 14: ___",
+          "ans": 2
+        },
+        {
+          "t": "num",
+          "d": "Factor of 12: ___",
+          "ans": 4
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 36,
+          "b": 4,
+          "ans": 9
+        },
+        {
+          "t": "dr",
+          "d": "31 ÷ 4",
+          "ans": "7 R 3",
+          "k": "dr:31:4"
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 20,
+          "b": 5,
+          "ans": 4
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 104,
+          "b": 8,
+          "ans": 13
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 10: ___",
+          "ans": 70
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Worksheet 10",
+      "op": "num",
+      "problems": [
+        {
+          "t": "dr",
+          "d": "15 ÷ 6",
+          "ans": "2 R 3",
+          "k": "dr:15:6"
+        },
+        {
+          "t": "dr",
+          "d": "48 ÷ 9",
+          "ans": "5 R 3",
+          "k": "dr:48:9"
+        },
+        {
+          "t": "dr",
+          "d": "67 ÷ 6",
+          "ans": "11 R 1",
+          "k": "dr:67:6"
+        },
+        {
+          "t": "dr",
+          "d": "60 ÷ 7",
+          "ans": "8 R 4",
+          "k": "dr:60:7"
+        },
+        {
+          "t": "num",
+          "d": "Factor of 44: ___",
+          "ans": 2
+        },
+        {
+          "t": "dr",
+          "d": "66 ÷ 7",
+          "ans": "9 R 3",
+          "k": "dr:66:7"
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 56,
+          "b": 8,
+          "ans": 7
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 7: ___",
+          "ans": 56
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 276,
+          "b": 4,
+          "ans": 69
+        },
+        {
+          "t": "num",
+          "d": "Factor of 16: ___",
+          "ans": 2
         }
       ]
     }

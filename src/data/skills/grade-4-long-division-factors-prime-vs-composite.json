@@ -281,15 +281,33 @@
       "problems": [
         {
           "t": "num",
+          "d": "63 is ___",
+          "ans": "composite",
+          "k": "pc:63"
+        },
+        {
+          "t": "num",
           "d": "84 is ___",
           "ans": "composite",
           "k": "pc:84"
         },
         {
-          "t": "dr",
-          "d": "29 ÷ 7",
-          "ans": "4 R 1",
-          "k": "dr:29:7"
+          "t": "num",
+          "d": "37 is ___",
+          "ans": "prime",
+          "k": "pc:37"
+        },
+        {
+          "t": "num",
+          "d": "11 is ___",
+          "ans": "prime",
+          "k": "pc:11"
+        },
+        {
+          "t": "num",
+          "d": "69 is ___",
+          "ans": "composite",
+          "k": "pc:69"
         },
         {
           "t": "num",
@@ -299,14 +317,76 @@
         },
         {
           "t": "num",
+          "d": "100 is ___",
+          "ans": "composite",
+          "k": "pc:100"
+        },
+        {
+          "t": "num",
+          "d": "98 is ___",
+          "ans": "composite",
+          "k": "pc:98"
+        },
+        {
+          "t": "num",
           "d": "15 is ___",
           "ans": "composite",
           "k": "pc:15"
         },
         {
           "t": "num",
-          "d": "Multiple of 5: ___",
-          "ans": 35
+          "d": "51 is ___",
+          "ans": "composite",
+          "k": "pc:51"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Worksheet 6",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "87 is ___",
+          "ans": "composite",
+          "k": "pc:87"
+        },
+        {
+          "t": "num",
+          "d": "43 is ___",
+          "ans": "prime",
+          "k": "pc:43"
+        },
+        {
+          "t": "num",
+          "d": "12 is ___",
+          "ans": "composite",
+          "k": "pc:12"
+        },
+        {
+          "t": "num",
+          "d": "79 is ___",
+          "ans": "prime",
+          "k": "pc:79"
+        },
+        {
+          "t": "num",
+          "d": "24 is ___",
+          "ans": "composite",
+          "k": "pc:24"
+        },
+        {
+          "t": "num",
+          "d": "74 is ___",
+          "ans": "composite",
+          "k": "pc:74"
+        },
+        {
+          "t": "num",
+          "d": "77 is ___",
+          "ans": "composite",
+          "k": "pc:77"
         },
         {
           "t": "num",
@@ -316,25 +396,285 @@
         },
         {
           "t": "num",
-          "d": "Factor of 48: ___",
-          "ans": 4
+          "d": "37 is ___",
+          "ans": "prime",
+          "k": "pc:37"
         },
         {
           "t": "num",
-          "d": "Multiple of 4: ___",
-          "ans": 12
+          "d": "86 is ___",
+          "ans": "composite",
+          "k": "pc:86"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Worksheet 7",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "31 is ___",
+          "ans": "prime",
+          "k": "pc:31"
+        },
+        {
+          "t": "num",
+          "d": "75 is ___",
+          "ans": "composite",
+          "k": "pc:75"
+        },
+        {
+          "t": "num",
+          "d": "27 is ___",
+          "ans": "composite",
+          "k": "pc:27"
+        },
+        {
+          "t": "num",
+          "d": "11 is ___",
+          "ans": "prime",
+          "k": "pc:11"
+        },
+        {
+          "t": "num",
+          "d": "87 is ___",
+          "ans": "composite",
+          "k": "pc:87"
+        },
+        {
+          "t": "num",
+          "d": "67 is ___",
+          "ans": "prime",
+          "k": "pc:67"
+        },
+        {
+          "t": "num",
+          "d": "19 is ___",
+          "ans": "prime",
+          "k": "pc:19"
+        },
+        {
+          "t": "num",
+          "d": "29 is ___",
+          "ans": "prime",
+          "k": "pc:29"
+        },
+        {
+          "t": "num",
+          "d": "94 is ___",
+          "ans": "composite",
+          "k": "pc:94"
         },
         {
           "t": "num",
           "d": "18 is ___",
           "ans": "composite",
           "k": "pc:18"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Worksheet 8",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "17 is ___",
+          "ans": "prime",
+          "k": "pc:17"
+        },
+        {
+          "t": "num",
+          "d": "9 is ___",
+          "ans": "composite",
+          "k": "pc:9"
+        },
+        {
+          "t": "num",
+          "d": "22 is ___",
+          "ans": "composite",
+          "k": "pc:22"
+        },
+        {
+          "t": "num",
+          "d": "25 is ___",
+          "ans": "composite",
+          "k": "pc:25"
+        },
+        {
+          "t": "num",
+          "d": "52 is ___",
+          "ans": "composite",
+          "k": "pc:52"
+        },
+        {
+          "t": "num",
+          "d": "84 is ___",
+          "ans": "composite",
+          "k": "pc:84"
+        },
+        {
+          "t": "num",
+          "d": "63 is ___",
+          "ans": "composite",
+          "k": "pc:63"
+        },
+        {
+          "t": "num",
+          "d": "86 is ___",
+          "ans": "composite",
+          "k": "pc:86"
+        },
+        {
+          "t": "num",
+          "d": "11 is ___",
+          "ans": "prime",
+          "k": "pc:11"
+        },
+        {
+          "t": "num",
+          "d": "31 is ___",
+          "ans": "prime",
+          "k": "pc:31"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Worksheet 9",
+      "op": "num",
+      "problems": [
+        {
+          "t": "dr",
+          "d": "8 ÷ 3",
+          "ans": "2 R 2",
+          "k": "dr:8:3"
         },
         {
           "t": "dr",
-          "d": "18 ÷ 4",
-          "ans": "4 R 2",
-          "k": "dr:18:4"
+          "d": "11 ÷ 3",
+          "ans": "3 R 2",
+          "k": "dr:11:3"
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 203,
+          "b": 7,
+          "ans": 29
+        },
+        {
+          "t": "num",
+          "d": "87 is ___",
+          "ans": "composite",
+          "k": "pc:87"
+        },
+        {
+          "t": "num",
+          "d": "86 is ___",
+          "ans": "composite",
+          "k": "pc:86"
+        },
+        {
+          "t": "dr",
+          "d": "23 ÷ 5",
+          "ans": "4 R 3",
+          "k": "dr:23:5"
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 6: ___",
+          "ans": 48
+        },
+        {
+          "t": "dr",
+          "d": "45 ÷ 8",
+          "ans": "5 R 5",
+          "k": "dr:45:8"
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 560,
+          "b": 7,
+          "ans": 80
+        },
+        {
+          "t": "num",
+          "d": "Factor of 34: ___",
+          "ans": 2
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Worksheet 10",
+      "op": "num",
+      "problems": [
+        {
+          "t": "num",
+          "d": "100 is ___",
+          "ans": "composite",
+          "k": "pc:100"
+        },
+        {
+          "t": "num",
+          "d": "3 is ___",
+          "ans": "prime",
+          "k": "pc:3"
+        },
+        {
+          "t": "num",
+          "d": "54 is ___",
+          "ans": "composite",
+          "k": "pc:54"
+        },
+        {
+          "t": "dr",
+          "d": "52 ÷ 8",
+          "ans": "6 R 4",
+          "k": "dr:52:8"
+        },
+        {
+          "t": "num",
+          "d": "57 is ___",
+          "ans": "composite",
+          "k": "pc:57"
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 90,
+          "b": 5,
+          "ans": 18
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 124,
+          "b": 4,
+          "ans": 31
+        },
+        {
+          "t": "b",
+          "o": "/",
+          "a": 24,
+          "b": 6,
+          "ans": 4
+        },
+        {
+          "t": "num",
+          "d": "31 is ___",
+          "ans": "prime",
+          "k": "pc:31"
+        },
+        {
+          "t": "num",
+          "d": "Multiple of 11: ___",
+          "ans": 88
         }
       ]
     }
