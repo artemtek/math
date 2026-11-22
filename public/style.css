@@ -147,6 +147,20 @@ nav.breadcrumb .crumb-rest {
 
 h1 { font-size: var(--text-h1); font-weight: var(--weight-bold); margin: 0 0 0.85rem; }
 
+#resume {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--radius-pill);
+  background: var(--orange);
+  color: var(--card);
+  text-decoration: none;
+  font-weight: var(--weight-bold);
+  box-shadow: var(--shadow-press);
+}
+
+#resume:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--orange-deep); }
+
 .sheet {
   background: var(--card);
   border: 1px solid var(--line);
@@ -294,6 +308,56 @@ ol.worksheet li.active::before { background: var(--orange-soft); color: var(--or
 .op.sub { color: var(--sub); }
 .op.mul { color: var(--mul); }
 .op.div { color: var(--div); }
+
+.frac-in {
+  grid-column: 6;
+  grid-row: 1;
+  justify-self: start;
+  display: inline-grid;
+  grid-template-columns: minmax(0, 3.1rem);
+  align-items: center;
+  width: 3.1rem;
+  padding: 0.12rem 0.2rem;
+  border: 2px solid var(--field);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.frac-bar {
+  height: 2px;
+  margin: 0.08rem 0.15rem;
+  border-radius: 1px;
+  background: var(--ink);
+}
+
+.frac-in input.part {
+  grid-column: 1;
+  grid-row: auto;
+  min-width: 0;
+  width: 100%;
+  height: 1.45rem;
+  margin: 0;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  box-shadow: none;
+}
+
+.frac-in:focus-within {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+.frac-in input.part:focus { outline: 0; border-color: transparent; box-shadow: none; }
+
+li.ok .frac-in { border-color: var(--ok); background: var(--ok-bg); box-shadow: none; }
+li.no .frac-in { border-color: var(--miss); background: var(--miss-bg); box-shadow: none; }
+li.ok.pop .frac-in { animation: yes-glow 0.5s ease-out; }
+
+li:has(.frac-in) .feedback { margin-left: 3.55rem; }
+li:has(.frac-in) button.erase { margin-left: 3.3rem; }
+
+input.answer { display: none; }
 
 input[type="text"] {
   grid-column: 6;

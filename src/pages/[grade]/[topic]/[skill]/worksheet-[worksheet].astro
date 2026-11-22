@@ -113,7 +113,13 @@ function equationColumns(tokens: Token[]): Token[] | null {
     <ol class="worksheet">
       {
         worksheet.problems.map((problem, index) => {
-          const tokens = promptTokens(formatProblem(problem, worksheet.op));
+          const raw = formatProblem(problem, worksheet.op);
+          const fracAns =
+            !Array.isArray(problem) &&
+            typeof problem.ans === "string" &&
+            /^\d+\/\d+$/.test(problem.ans);
+          const exact = !Array.isArray(problem) && problem.t === "fs";
+          const tokens = promptTokens(fracAns ? raw.replace(/ = ___\/___$/, "") : raw);
           const columns = equationColumns(tokens);
           return (
             <li
@@ -125,15 +131,42 @@ function equationColumns(tokens: Token[]): Token[] | null {
                     <span class={token.kind === "op" ? opClass(token.text) : token.kind}>{token.text}</span>
                   ),
                 )}</span
-              ><input
-                name={`problem-${index}`}
-                type="text"
-                inputmode="none"
-                autocomplete="off"
-                autocapitalize="off"
-                spellcheck="false"
-                aria-label={`Answer for problem ${index + 1}`}
-              /><span class="feedback" data-result-for={index}></span><button type="button" class="erase" hidden aria-label={`Erase answer ${index + 1}`}>🗑️</button></li>
+              >{fracAns ? (
+                <span class="frac-in">
+                  <input
+                    class="part"
+                    data-part="n"
+                    type="text"
+                    inputmode="none"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    aria-label={`Numerator for problem ${index + 1}`}
+                  />
+                  <span class="frac-bar" aria-hidden="true"></span>
+                  <input
+                    class="part"
+                    data-part="d"
+                    type="text"
+                    inputmode="none"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    aria-label={`Denominator for problem ${index + 1}`}
+                  />
+                  <input class="answer" hidden name={`problem-${index}`} data-exact={exact ? "1" : undefined} />
+                </span>
+              ) : (
+                <input
+                  name={`problem-${index}`}
+                  type="text"
+                  inputmode="none"
+                  autocomplete="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  aria-label={`Answer for problem ${index + 1}`}
+                />
+              )}<span class="feedback" data-result-for={index}></span><button type="button" class="erase" hidden aria-label={`Erase answer ${index + 1}`}>🗑️</button></li>
           );
         })
       }
