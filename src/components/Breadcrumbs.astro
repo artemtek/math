@@ -9,7 +9,8 @@ interface Props {
 }
 
 const { crumbs } = Astro.props;
-const trail = crumbs[0]?.label === "Home" ? crumbs : [{ href: "/", label: "Home" }, ...crumbs];
+const homeHref = import.meta.env.BASE_URL;
+const trail = crumbs[0]?.label === "Home" ? crumbs : [{ href: homeHref, label: "Home" }, ...crumbs];
 const icons = ["🏠", "🎒", "📚", "✏️", "📝"];
 const [home, ...rest] = trail;
 ---

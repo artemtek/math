@@ -33,6 +33,10 @@ Runtime: `src/lib/worksheets.ts` merges catalog + skill JSON for pages.
 - `npm run test:e2e` — Playwright smoke (navigation, keypad, one worksheet per grade).
 - `npm test` — `build` + both layers.
 
+## Deployment
+
+Published at **https://artemtek.github.io/math/** via GitHub Pages. Pushes to `dev` run `.github/workflows/deploy-pages.yml` (`SITE_BASE=/math/`).
+
 ## Development
 
 When starting the dev server, use background mode:

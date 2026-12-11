@@ -8,8 +8,19 @@ import { enumerateSitePaths, sitePathToDistFile } from "./lib/paths.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const distDir = path.join(root, "dist");
+const deployedBase = (process.env.SITE_BASE || "/").replace(/\/?$/, "/");
 
 const sitePaths = new Set(enumerateSitePaths());
+
+function stripDeployedBase(urlPath) {
+  if (deployedBase === "/") return urlPath;
+  const baseNoSlash = deployedBase.replace(/\/$/, "");
+  if (urlPath === baseNoSlash || urlPath === deployedBase) return "/index.html";
+  if (urlPath.startsWith(baseNoSlash + "/")) {
+    return urlPath.slice(baseNoSlash.length) || "/index.html";
+  }
+  return urlPath;
+}
 
 function resolveHref(fromSitePath, href) {
   const raw = href.split("#")[0].split("?")[0].trim();
@@ -17,8 +28,12 @@ function resolveHref(fromSitePath, href) {
     return null;
   }
   if (raw.startsWith("/")) {
-    const normalized =
+    let normalized =
       raw === "/" ? "/index.html" : raw.endsWith(".html") ? raw : raw.endsWith("/") ? `${raw}index.html` : raw;
+    normalized = stripDeployedBase(normalized);
+    if (!normalized.endsWith(".html") && !normalized.includes(".")) {
+      normalized = `${normalized}.html`;
+    }
     return normalized;
   }
   const baseDir = path.posix.dirname(fromSitePath === "/index.html" ? "/index.html" : fromSitePath);

@@ -6,6 +6,7 @@ import {
   getNextWorksheet,
   getWorksheet,
   gradePath,
+  homePath,
   skillPath,
   topicPath,
   grades,
@@ -35,7 +36,7 @@ const skill = topic?.skills.find((s) => s.id === skillId);
 const worksheet = getWorksheet(gradeId!, topicId!, skillId!, worksheetId!);
 
 if (!grade || !topic || !skill || !worksheet) {
-  return Astro.redirect("/");
+  return Astro.redirect(homePath());
 }
 
 const next = getNextWorksheet(gradeId!, topicId!, skillId!, worksheetId!);
@@ -80,7 +81,7 @@ function equationColumns(tokens: Token[]): Token[] | null {
 <Base title={`${skill.name} — ${worksheet.name}`}>
   <Breadcrumbs
     crumbs={[
-      { href: "/", label: "Home" },
+      { href: homePath(), label: "Home" },
       { href: gradePath(grade.id), label: grade.name },
       { href: topicPath(grade.id, topic.id), label: topic.name },
       { href: skillPath(grade.id, topic.id, skill.id), label: skill.name },

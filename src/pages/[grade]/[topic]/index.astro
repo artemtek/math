@@ -1,7 +1,7 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
-import { getTopic, gradePath, skillPath, worksheetPath, grades } from "../../../lib/worksheets";
+import { getTopic, gradePath, homePath, skillPath, worksheetPath, grades } from "../../../lib/worksheets";
 
 export function getStaticPaths() {
   return grades.flatMap((grade) =>
@@ -16,14 +16,14 @@ const grade = grades.find((g) => g.id === gradeId);
 const topic = getTopic(gradeId!, topicId!);
 
 if (!grade || !topic) {
-  return Astro.redirect("/");
+  return Astro.redirect(homePath());
 }
 ---
 
 <Base title={`${grade.name} — ${topic.name}`}>
   <Breadcrumbs
     crumbs={[
-      { href: "/", label: "Home" },
+      { href: homePath(), label: "Home" },
       { href: gradePath(grade.id), label: grade.name },
       { label: topic.name },
     ]}

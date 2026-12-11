@@ -142,20 +142,30 @@ export function getWorksheet(gradeId: string, topicId: string, skillId: string, 
   return getSkill(gradeId, topicId, skillId)?.worksheets.find((w) => w.id === worksheetId);
 }
 
+function sitePath(relative: string) {
+  const base = import.meta.env.BASE_URL;
+  const segment = relative.replace(/^\//, "");
+  return `${base}${segment}`;
+}
+
+export function homePath() {
+  return import.meta.env.BASE_URL;
+}
+
 export function gradePath(gradeId: string) {
-  return `/${gradeId}.html`;
+  return sitePath(`${gradeId}.html`);
 }
 
 export function topicPath(gradeId: string, topicId: string) {
-  return `/${gradeId}/${topicId}.html`;
+  return sitePath(`${gradeId}/${topicId}.html`);
 }
 
 export function skillPath(gradeId: string, topicId: string, skillId: string) {
-  return `/${gradeId}/${topicId}/${skillId}.html`;
+  return sitePath(`${gradeId}/${topicId}/${skillId}.html`);
 }
 
 export function worksheetPath(gradeId: string, topicId: string, skillId: string, worksheetId: string) {
-  return `/${gradeId}/${topicId}/${skillId}/worksheet-${worksheetId}.html`;
+  return sitePath(`${gradeId}/${topicId}/${skillId}/worksheet-${worksheetId}.html`);
 }
 
 export function flattenSkills(): SkillContext[] {
