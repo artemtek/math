@@ -10,9 +10,17 @@
     "build": "astro build",
     "generate:worksheets": "node src/data/generate-worksheets.mjs",
     "preview": "astro preview --host --port 8080",
+    "test:pages": "node test/validate-pages.mjs",
+    "test:e2e": "playwright test",
+    "test": "npm run build && npm run test:pages && npm run test:e2e",
     "astro": "astro"
   },
   "dependencies": {
     "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "linkedom": "^0.18.12",
+    "typescript": "^5.9.3"
   }
 }

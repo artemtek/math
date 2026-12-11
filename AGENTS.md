@@ -27,6 +27,12 @@ Runtime: `src/lib/worksheets.ts` merges catalog + skill JSON for pages.
 - `/grade-1/addition/adding-1.html` — skill hub (worksheets 1–10)
 - `/grade-1/addition/adding-1/worksheet-1.html` — worksheet
 
+## Testing
+
+- `npm run test:pages` — after `build`, validates all 1,347 HTML files (links, worksheet embed JSON).
+- `npm run test:e2e` — Playwright smoke (navigation, keypad, one worksheet per grade).
+- `npm test` — `build` + both layers.
+
 ## Development
 
 When starting the dev server, use background mode:
